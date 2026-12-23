@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "openswitch82") (type "KiCad") (uri "${KIPRJMOD}/openswitch82.pretty") (options "") (descr "OpenSwitch 8:2 project footprints"))
+)
