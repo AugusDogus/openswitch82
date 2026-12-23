@@ -1115,6 +1115,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bbe52b0-9115-4391-91b4-03d662781bc4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bbe52b0-9115-4391-91b4-03d662781bc4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -1275,6 +1301,17 @@
 			(uuid "cd3648e3-567b-477f-98fa-7c355933e30a")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-026_green.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -1915,6 +1952,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51a75763-784e-458f-926e-aec01b733213")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51a75763-784e-458f-926e-aec01b733213")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -2075,6 +2138,17 @@
 			(uuid "f37668b1-1fd3-485d-9661-9bfc68358a0c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-024_yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -5861,6 +5935,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6ae6bec-a572-4b20-a18f-408660a50249")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6ae6bec-a572-4b20-a18f-408660a50249")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -6021,6 +6121,17 @@
 			(uuid "3d568410-f585-4e81-9156-8114077ddb28")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -8757,6 +8868,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2c6db73-f790-42d8-a767-452ab8f5d33c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2c6db73-f790-42d8-a767-452ab8f5d33c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -8917,6 +9054,17 @@
 			(uuid "d341ae4b-b478-45a6-be2d-ebab5b3a31a5")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-025_blue.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
 		(layer "F.Cu")
@@ -13797,6 +13945,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8fd1203-4ff7-4d49-95c4-5a0fbfe31288")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8fd1203-4ff7-4d49-95c4-5a0fbfe31288")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -13957,6 +14131,17 @@
 			(uuid "1565ac13-f9b6-487d-890f-1f3a6e11ca81")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
@@ -14384,6 +14569,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c225378-e496-457d-b895-f96bc140373d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c225378-e496-457d-b895-f96bc140373d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -14544,6 +14755,17 @@
 			(uuid "737bf7e9-d1c3-4ef6-98da-cc24415e316b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-023_white.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -14919,6 +15141,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c84251d2-308e-4281-82ea-aca785a00521")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c84251d2-308e-4281-82ea-aca785a00521")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -15079,6 +15327,17 @@
 			(uuid "16dfd6b5-c715-45db-9769-abd9e6d44524")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-026_green.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
@@ -18724,6 +18983,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9f0f7e9-26c7-44a5-8ed5-0f442b66476e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9f0f7e9-26c7-44a5-8ed5-0f442b66476e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -18884,6 +19169,17 @@
 			(uuid "0ef46991-ccc8-47bc-be82-2d75f2db2752")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-026_green.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
 		(layer "F.Cu")
@@ -19493,6 +19789,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef413de8-e22e-425d-a40e-decd72b34b48")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef413de8-e22e-425d-a40e-decd72b34b48")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -19653,6 +19975,17 @@
 			(uuid "84fb0aa9-8f14-4bf9-a540-e6b1b3e72be1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-023_white.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 		(layer "F.Cu")
@@ -20824,6 +21157,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5117e8fa-5ed2-41fe-8b5e-5dd09341f858")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5117e8fa-5ed2-41fe-8b5e-5dd09341f858")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -20984,6 +21343,17 @@
 			(uuid "4c225595-bde3-4a2e-952d-a0a9f861e670")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-024_yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -22403,6 +22773,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd64916b-f89c-4d43-9ee7-c708d9339c7e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd64916b-f89c-4d43-9ee7-c708d9339c7e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -22563,6 +22959,17 @@
 			(uuid "155c14be-aee6-4408-b20f-356aaa632dbb")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -22618,6 +23025,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d2456e0-e721-48ca-a946-1814c92488e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d2456e0-e721-48ca-a946-1814c92488e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -22833,6 +23266,17 @@
 			(uuid "c97b9603-8007-48df-a969-a60cdfc957a1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-025_blue.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 		(layer "F.Cu")
@@ -24624,6 +25068,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f38bdf65-9da0-45b4-a50b-f406689910e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f38bdf65-9da0-45b4-a50b-f406689910e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -24784,6 +25254,17 @@
 			(uuid "9725982d-d5f7-4215-89f0-6cb2d9ecc9cb")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-024_yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -25469,6 +25950,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1754db63-8757-4b9e-a85c-f3671625172c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1754db63-8757-4b9e-a85c-f3671625172c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -25629,6 +26136,17 @@
 			(uuid "87026faa-8104-4328-8096-09388b72483d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-023_white.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -26579,6 +27097,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c476b1c1-99c9-44c3-8835-12e03f82be96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c476b1c1-99c9-44c3-8835-12e03f82be96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -26739,6 +27283,17 @@
 			(uuid "ab0a3cc1-63e8-46e3-9805-e554fbb55128")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-026_green.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -26794,6 +27349,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a7421bf-8db9-41e8-a222-08711d4839d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a7421bf-8db9-41e8-a222-08711d4839d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -27009,6 +27590,17 @@
 			(uuid "afddf78d-3988-4b47-ad6a-10d6201c4e9c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
@@ -28551,6 +29143,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4849a28f-ec2b-4f2c-a2c6-33754f6e3ce4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4849a28f-ec2b-4f2c-a2c6-33754f6e3ce4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -28711,6 +29329,17 @@
 			(uuid "c10119d7-1557-4e56-bb28-f0ea5a3b1c09")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -28766,6 +29395,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12759ffd-5c53-4dcc-84ce-5747c46f63da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12759ffd-5c53-4dcc-84ce-5747c46f63da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -28981,6 +29636,17 @@
 			(uuid "6623ac7e-2c3f-4035-9288-9406ac82d8eb")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-023_white.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -29036,6 +29702,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d7a8fd2-9dd3-432f-bf58-252396b7433b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d7a8fd2-9dd3-432f-bf58-252396b7433b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29251,6 +29943,17 @@
 			(uuid "5501630b-2b55-4ec3-ad85-472b344bbfe7")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-025_blue.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -30201,6 +30904,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94f9d6fc-7e15-4ad0-adfe-55e216c63d18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94f9d6fc-7e15-4ad0-adfe-55e216c63d18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -30361,6 +31090,17 @@
 			(uuid "d83a5c69-057e-4493-95c3-ae5e54bf7474")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -31001,6 +31741,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20cec83c-7b8c-4276-a2b3-47465619864e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20cec83c-7b8c-4276-a2b3-47465619864e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -31161,6 +31927,17 @@
 			(uuid "74a0324f-6e34-4135-9003-394ff2e1acbd")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -31216,6 +31993,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6c8392d-d942-4bc1-a4ac-6400bb8c8e58")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6c8392d-d942-4bc1-a4ac-6400bb8c8e58")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -31431,6 +32234,17 @@
 			(uuid "7315ae10-b1bf-419a-9428-3f7333fdf054")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-023_white.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
@@ -31851,6 +32665,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f4190b7-1264-4704-9989-b142b75d7912")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f4190b7-1264-4704-9989-b142b75d7912")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -32011,6 +32851,17 @@
 			(uuid "a1310f34-231a-4f91-8571-9bfc3707b658")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-025_blue.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -32889,6 +33740,32 @@
 				)
 			)
 		)
+		(property "MPN" "PZ254V-12-8P"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a78d73dc-6857-419f-874a-d84daf6ae2f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PH2-08-UA"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a78d73dc-6857-419f-874a-d84daf6ae2f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "PH2-08-UA"
 			(at 0 0 90)
 			(unlocked yes)
@@ -32965,12 +33842,24 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Adam Tech"
+		(property "Manufacturer" "XFCN"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e0de91dd-70f8-4db9-916e-5e7b77a40492")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C492421"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e938b76b-e0b0-4bb8-9108-9d125d5a7bb0")
 			(effects
 				(font
 					(size 1 1)
@@ -35834,6 +36723,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6d26d73-9e97-4aea-a599-0bc778e24bb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6d26d73-9e97-4aea-a599-0bc778e24bb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -35994,6 +36909,17 @@
 			(uuid "f440fd13-6e0e-4585-a2d7-8aeea6fc6b9f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-024_yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -37474,6 +38400,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2d878f0-61a4-4238-bc11-34fcacde8236")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2d878f0-61a4-4238-bc11-34fcacde8236")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -37634,6 +38586,17 @@
 			(uuid "b7375679-8aa5-4b28-be6e-52e464998a32")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-026_green.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -39272,6 +40235,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44e49d20-54fe-4979-8f6c-5b1530eedeb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44e49d20-54fe-4979-8f6c-5b1530eedeb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -39432,6 +40421,17 @@
 			(uuid "b75422f1-799d-4ebb-8525-7d15df681236")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-023_white.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -40337,6 +41337,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "289a25f2-2eed-47cd-aa34-a6f365c83fc9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "289a25f2-2eed-47cd-aa34-a6f365c83fc9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -40497,6 +41523,17 @@
 			(uuid "6c91fb1c-0a44-4a03-863c-6567884ec91f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
@@ -40917,6 +41954,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acfe4cfb-7dc0-41c9-8660-9d411e275ab3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acfe4cfb-7dc0-41c9-8660-9d411e275ab3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -41077,6 +42140,17 @@
 			(uuid "94f15d6e-3c33-41de-82b8-95735edee77b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-025_blue.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -41983,6 +43057,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "689d36bd-0342-4dbd-ab04-022771711be1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "689d36bd-0342-4dbd-ab04-022771711be1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -42143,6 +43243,17 @@
 			(uuid "e8348883-d3ed-4227-b644-41dc4412faf7")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-026_green.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -42198,6 +43309,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebd138b6-ea21-4afd-bbd8-1e1d05be523b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebd138b6-ea21-4afd-bbd8-1e1d05be523b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -42413,6 +43550,17 @@
 			(uuid "fa98c5c3-dec1-4697-9da3-ded23f1683ff")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -43673,6 +44821,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bee484a0-6cac-40dd-8cc4-31bc2578631f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bee484a0-6cac-40dd-8cc4-31bc2578631f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -43833,6 +45007,17 @@
 			(uuid "72fe2992-12b7-4b7d-8841-7c0c3e2f8ff8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -43888,6 +45073,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8ab2bb4-d86c-483f-b8d9-44fb34947ed3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8ab2bb4-d86c-483f-b8d9-44fb34947ed3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -44103,6 +45314,17 @@
 			(uuid "44991eb2-c2ae-4f3b-b84b-13fd87784fc2")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-025_blue.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
@@ -47264,6 +48486,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5d48df1-f9a4-4020-b366-4596347e34f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5d48df1-f9a4-4020-b366-4596347e34f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -47424,6 +48672,17 @@
 			(uuid "1f2f7b8f-5fc5-4d58-9488-240cc701cdb4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -47799,6 +49058,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67f305bf-53e6-49ba-b223-11f7a0bd80f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67f305bf-53e6-49ba-b223-11f7a0bd80f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -47959,6 +49244,17 @@
 			(uuid "da205777-f819-4783-a6ae-81f955dc3acd")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-024_yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
@@ -49756,6 +51052,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54c116d9-f735-4b09-af88-650de12e8245")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54c116d9-f735-4b09-af88-650de12e8245")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -49916,6 +51238,17 @@
 			(uuid "24b01f10-a75d-4cbb-bd7a-5c5cb7911a3b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -50821,6 +52154,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a91a1f5e-d355-4920-99c3-11cb80a98ec3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a91a1f5e-d355-4920-99c3-11cb80a98ec3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -50981,6 +52340,17 @@
 			(uuid "e22c5753-a909-4b38-95da-745bbafa5e41")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-026_green.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -51673,6 +53043,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c569fb5f-ded0-4fd5-8038-6a72e15fe7ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c569fb5f-ded0-4fd5-8038-6a72e15fe7ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -51833,6 +53229,17 @@
 			(uuid "a28b9ea3-bc29-4e07-b399-a9152719c9a8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
@@ -56233,6 +57640,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "faf5e8bb-f3cf-4d6e-a2ae-cd8203f311bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "faf5e8bb-f3cf-4d6e-a2ae-cd8203f311bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -56393,6 +57826,17 @@
 			(uuid "2f0aa578-46b5-4925-90ec-179fa39c4f18")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-025_blue.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -60780,6 +62224,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b467797c-1820-4261-85e7-d549c4fb30af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b467797c-1820-4261-85e7-d549c4fb30af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -60940,6 +62410,17 @@
 			(uuid "07f79043-bab4-43f1-8cad-47f3b161cdd3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-025_blue.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -64275,6 +65756,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b081db91-7efc-446b-a37c-1a40713a01e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b081db91-7efc-446b-a37c-1a40713a01e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -64435,6 +65942,17 @@
 			(uuid "3f55328e-fdac-41ee-b2de-167ef4bcf6c7")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-024_yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -64490,6 +66008,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "472cb4ce-7190-46aa-819f-a05fdfce3850")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "472cb4ce-7190-46aa-819f-a05fdfce3850")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -64705,6 +66249,17 @@
 			(uuid "0e9ab411-4d92-4eba-a6eb-4ca1e4d6139c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-024_yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
@@ -70950,6 +72505,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48ddff69-9cc0-4a0a-8e17-6ae581b8b0c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48ddff69-9cc0-4a0a-8e17-6ae581b8b0c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -71110,6 +72691,17 @@
 			(uuid "2a87b17b-c692-4a80-8b26-e1f031989920")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
@@ -78751,6 +80343,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77a69d08-cee0-4f36-a064-3d28f268fe21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77a69d08-cee0-4f36-a064-3d28f268fe21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -78911,6 +80529,17 @@
 			(uuid "16e55346-f086-4422-8fce-48bfc18b4287")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-026_green.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -79551,6 +81180,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7470422-3f28-44fc-ad73-b2bc333ba408")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7470422-3f28-44fc-ad73-b2bc333ba408")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -79711,6 +81366,17 @@
 			(uuid "eb8051bd-de6c-4ecd-b585-cdd8e8c34d5e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -81191,6 +82857,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86b21924-9d1e-4670-b307-83025606774a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86b21924-9d1e-4670-b307-83025606774a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -81351,6 +83043,17 @@
 			(uuid "2be62f5e-a8c6-4659-8e71-50f81e04b1d4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -81406,6 +83109,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d35939de-4bdb-48af-b4d8-9a36dea7d564")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d35939de-4bdb-48af-b4d8-9a36dea7d564")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -81621,6 +83350,17 @@
 			(uuid "bcce1d98-18a8-4829-8a39-1780477d85ba")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Package_QFP:LQFP-48_7x7mm_P0.5mm"
 		(layer "F.Cu")
@@ -83381,6 +85121,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c7f7155-545a-4ca3-a34b-4cfea9bc0adc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c7f7155-545a-4ca3-a34b-4cfea9bc0adc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -83541,6 +85307,17 @@
 			(uuid "2be921ad-5cb6-4e1f-b634-5bf77b14eb8c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-023_white.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -86171,6 +87948,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cdcd340-ee52-4e90-8fc4-2fbd5adb2351")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cdcd340-ee52-4e90-8fc4-2fbd5adb2351")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -86331,6 +88134,17 @@
 			(uuid "81161367-0d00-49d7-8f3b-5aa4cf685685")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-025_blue.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -86706,6 +88520,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0468719-b168-4c60-95fe-76e8f8737e7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0468719-b168-4c60-95fe-76e8f8737e7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -86866,6 +88706,17 @@
 			(uuid "06c02e8f-4ad4-43ed-b68c-8e67217b24c5")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-026_green.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
 		(layer "F.Cu")
@@ -87475,6 +89326,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1035709d-cadc-43aa-bf79-4f10d13b5dbf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-025"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1035709d-cadc-43aa-bf79-4f10d13b5dbf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -87635,6 +89512,17 @@
 			(uuid "994e357e-4a3b-4428-aa68-a0bf44c9bc51")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-025_blue.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
@@ -88857,6 +90745,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6207cb10-182b-45ad-913a-9d2b4356a8d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6207cb10-182b-45ad-913a-9d2b4356a8d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -89017,6 +90931,17 @@
 			(uuid "0d0fa533-ca1d-4ae3-9d67-97caba699b01")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-023_white.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -92487,6 +94412,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2db21756-02c4-4d05-ab04-790d8905062a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2db21756-02c4-4d05-ab04-790d8905062a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -92647,6 +94598,17 @@
 			(uuid "03932b64-4799-48cf-91f3-5526eacf6917")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -92702,6 +94664,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8ba4bad-dc92-4cdd-8646-d625585a5906")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8ba4bad-dc92-4cdd-8646-d625585a5906")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -92917,6 +94905,17 @@
 			(uuid "cd12a2a0-e5bf-4f43-9453-81b7d4ee2b63")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-023_white.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -93822,6 +95821,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20a2a241-b90b-4429-b6b8-bc8da9b28ae1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20a2a241-b90b-4429-b6b8-bc8da9b28ae1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -93982,6 +96007,17 @@
 			(uuid "f24ce8d8-05ff-4371-8a70-c33ba551afb0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-024_yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
@@ -94409,6 +96445,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8681b534-e4ce-4f38-ae36-61d3ef4dc77e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8681b534-e4ce-4f38-ae36-61d3ef4dc77e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -94569,6 +96631,17 @@
 			(uuid "00ffa203-6f86-4cdc-ba18-4f432631bbb0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-024_yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -95519,6 +97592,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "538a6a62-39f1-4dfd-b911-93c6170a2240")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "538a6a62-39f1-4dfd-b911-93c6170a2240")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -95679,6 +97778,17 @@
 			(uuid "1c30d2f9-2356-4e02-87e4-af2596ea858d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "openswitch82:RCA_SameSky_RCJ-02x_Vertical"
 		(layer "F.Cu")
@@ -95734,6 +97844,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6257cd22-97a9-4847-8aa7-b3b48267f51d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-023"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6257cd22-97a9-4847-8aa7-b3b48267f51d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -95949,6 +98085,17 @@
 			(uuid "f642bc62-1310-4f04-939e-1229da3bc586")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-023_white.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -96324,6 +98471,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3917122f-9073-4163-96ce-c0c0d44941a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-024"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3917122f-9073-4163-96ce-c0c0d44941a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -96484,6 +98657,17 @@
 			(uuid "c6da0fff-6425-4b10-abb2-5835c0a0501c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-024_yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
@@ -97434,6 +99618,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16e9d3fc-a860-412a-b18d-ceca7e1a332d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-022"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16e9d3fc-a860-412a-b18d-ceca7e1a332d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -97594,6 +99804,17 @@
 			(uuid "f3fba5c9-6296-4267-a576-09e47e495f11")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-022_red.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -100733,6 +102954,32 @@
 				)
 			)
 		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d948f17-f2ac-4902-9947-240e4863587d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RCJ-026"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d948f17-f2ac-4902-9947-240e4863587d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Field0" ""
 			(at 0 0 270)
 			(layer "F.SilkS")
@@ -100893,6 +103140,17 @@
 			(uuid "d3a64fec-1af2-4826-9bb0-6ffa040091cc")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/openswitch82.3dshapes/RCJ-026_green.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
