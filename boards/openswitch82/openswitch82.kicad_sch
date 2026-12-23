@@ -21940,23 +21940,25 @@
 		(dnp no)
 		(uuid "1aa8987b-613b-4aa2-bdc2-4d1af259ff5c")
 		(property "Reference" "U3"
-			(at 161.29 37.54 0)
+			(at 164.56 37.3 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "DG4051E"
-			(at 161.29 39.54 0)
+			(at 164.56 39.3 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
@@ -22449,23 +22451,25 @@
 		(dnp no)
 		(uuid "1d2b9760-b8eb-40cc-aa23-050e41337b1c")
 		(property "Reference" "U1"
-			(at 39.37 37.54 0)
+			(at 42.64 37.3 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "DG4051E"
-			(at 39.37 39.54 0)
+			(at 42.64 39.3 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
@@ -22670,23 +22674,25 @@
 		(dnp no)
 		(uuid "1e23f4d3-b6a7-470f-9a0f-634b9a714660")
 		(property "Reference" "U8"
-			(at 410.21 149.3 0)
+			(at 413.48 149.06 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "74HCT4051"
-			(at 410.21 151.3 0)
+			(at 413.48 151.06 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
@@ -24739,23 +24745,25 @@
 		(dnp no)
 		(uuid "2ce792d5-123e-47e7-92d4-c9818c698dca")
 		(property "Reference" "U2"
-			(at 39.37 146.76 0)
+			(at 42.64 146.52 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "DG4051E"
-			(at 39.37 148.76 0)
+			(at 42.64 148.52 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
@@ -27190,23 +27198,25 @@
 		(dnp no)
 		(uuid "3b1b6760-6de2-4fa7-990b-cc4f8c89585d")
 		(property "Reference" "U20"
-			(at 170.18 285.934 0)
+			(at 172.7 286.4 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 170.18 287.934 0)
+			(at 172.7 288.4 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
@@ -27885,23 +27895,25 @@
 		(dnp no)
 		(uuid "40f628c5-809c-4223-b731-aac746516640")
 		(property "Reference" "U5"
-			(at 283.21 37.54 0)
+			(at 286.48 37.3 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "74HCT4051"
-			(at 283.21 39.54 0)
+			(at 286.48 39.3 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
@@ -29396,23 +29408,25 @@
 		(dnp no)
 		(uuid "5095ebb5-b319-43de-8f59-131c2c6163a7")
 		(property "Reference" "U11"
-			(at 86.36 37.54 0)
+			(at 86.86 38.4 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "LMH6720"
-			(at 86.36 39.54 0)
+			(at 86.86 40.4 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
@@ -32592,23 +32606,25 @@
 		(dnp no)
 		(uuid "686f538f-a7e1-475b-b90c-62c37a3fc7f6")
 		(property "Reference" "U12"
-			(at 86.36 146.76 0)
+			(at 86.86 147.62 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "LMH6720"
-			(at 86.36 148.76 0)
+			(at 86.86 149.62 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
@@ -33430,23 +33446,25 @@
 		(dnp no)
 		(uuid "6f0b7726-d874-4a96-b591-3baf666cbdf8")
 		(property "Reference" "U10"
-			(at 287.02 326.32 0)
+			(at 294 244.6 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "STM32F072CBT6"
-			(at 287.02 328.32 0)
+			(at 294 246.8 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_QFP:LQFP-48_7x7mm_P0.5mm"
@@ -34931,23 +34949,25 @@
 		(dnp no)
 		(uuid "79e61cc9-f9dd-4e6e-8434-0c2aa6a9705c")
 		(property "Reference" "U14"
-			(at 208.28 146.76 0)
+			(at 208.78 147.62 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "LMH6720"
-			(at 208.28 148.76 0)
+			(at 208.78 149.62 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
@@ -35975,23 +35995,25 @@
 		(dnp no)
 		(uuid "8afb046e-959e-4a68-9185-c8656624e440")
 		(property "Reference" "U13"
-			(at 208.28 37.54 0)
+			(at 208.78 38.4 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "LMH6720"
-			(at 208.28 39.54 0)
+			(at 208.78 40.4 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
@@ -38991,25 +39013,25 @@
 		(dnp no)
 		(uuid "a3190326-ffc2-40d5-a8f6-caed272e0e5a")
 		(property "Reference" "C52"
-			(at 195.264 364.66 0)
+			(at 190.8 364.7 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 195.264 366.86 0)
+			(at 190.8 366.8 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
@@ -39454,9 +39476,9 @@
 		(dnp no)
 		(uuid "a82c86c0-ffca-4d12-889e-9bdcc02fb20e")
 		(property "Reference" "FB1"
-			(at 182.842 251.071 90)
+			(at 182.88 256.8 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39464,9 +39486,9 @@
 			)
 		)
 		(property "Value" "120R"
-			(at 182.842 257.029 90)
+			(at 182.88 258.8 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39660,23 +39682,25 @@
 		(dnp no)
 		(uuid "a9574ac0-b74a-46e6-a46c-6cd8321cf4c4")
 		(property "Reference" "U7"
-			(at 407.67 37.54 0)
+			(at 410.94 37.3 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "74HCT4051"
-			(at 407.67 39.54 0)
+			(at 410.94 39.3 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
@@ -44533,23 +44557,25 @@
 		(dnp no)
 		(uuid "d0525ff0-d842-4abf-b1bd-f303126c9c94")
 		(property "Reference" "U4"
-			(at 161.29 146.76 0)
+			(at 164.56 146.52 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "DG4051E"
-			(at 161.29 148.76 0)
+			(at 164.56 148.52 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
@@ -44778,23 +44804,25 @@
 		(dnp no)
 		(uuid "d0b31865-adfc-44ad-be3a-9887f581c156")
 		(property "Reference" "U6"
-			(at 283.21 144.22 0)
+			(at 286.48 143.98 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "74HCT4051"
-			(at 283.21 146.22 0)
+			(at 286.48 145.98 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
