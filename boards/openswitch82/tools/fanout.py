@@ -45,12 +45,34 @@ def audio(x):
     trk("GND", P(7.2, 2.125), P(7.2, 3.3)); via("GND", *P(7.2, 3.3))
 for x in (9, 34.5, 60, 99.5): video(x)
 for x in (87, 126): mux(x, False, e_gnd=True)
-for x in (138.5, 165): audio(x)
+for x in (138.5, 166): audio(x)
 for c in (26, 60, 94, 128, 172):          # ESD diode grounds
     for y0 in (13, 84):
         for k in range(3):
             for s in (-1, 1):
                 y = y0 + 14 * k; trk("GND", (c, y + s * 3.05), (c, y + s * 4.1), w=0.3); via("GND", c, y + s * 4.1)
+pos = {}
+for f in b.get_footprints():
+    r = f.reference_field.text.value
+    for p in f.definition.pads: pos.setdefault((r, p.number), (p.position.x / 1e6 - X0, p.position.y / 1e6 - Y0, p.net.name))
+def tap(ref, pad, dx, dy, w=0.25):
+    x, y, net = pos[ref, str(pad)]
+    trk(net, (x, y), (x + dx, y + dy), w=w); via(net, x + dx, y + dy)
+def gnd(ref, dx, dy, w=0.25):
+    pad = next(p for p in ("1", "2") if pos[ref, p][2] == "GND"); tap(ref, pad, dx, dy, w)
+for pin, dx, dy in ((8, 1.4, 0), (23, 0, -1.4), (35, -1.4, 0), (47, 0, 1.4)): tap("U10", pin, dx, dy, 0.2)
+gnd("C56", -1.0, -0.85); gnd("C61", -1.0, 0); gnd("C60", -1.0, 0); gnd("C62", -1.0, 0)
+gnd("C57", 0, -1.05); gnd("C59", 0, -1.1); gnd("C58", 0, 1.0); gnd("C37", 0, 1.0); gnd("C42", 1.1, 0); gnd("C41", 0, -0.95); gnd("R94", 0, -1.0)
+tap("U22", 2, 1.14, 0); gnd("C54", 0.95, 0); gnd("C55", -1.0, 0); gnd("R103", 1.0, 0)
+for k in range(1, 11): gnd(f"LD{k}", 0, -1.1)
+tap("J1", "A1", 0, -1.2, 0.3); tap("J1", "A12", 0, -1.2, 0.3)
+gnd("D100", 0, 1.4, 0.4); gnd("C46", -1.35, 0); gnd("C48", -1.35, 0); gnd("C47", 1.35, 0); gnd("C49", 1.35, 0)
+tap("U20", 2, 1.14, 0)
+trk("GND", pos["U21", "2"][:2], (151, 96.6 + 0), (151, 97.4), w=0.25); via("GND", 151, 96.6); via("GND", 151, 97.4)
+gnd("C50", -1.1, 0); gnd("C52", -1.1, 0); gnd("C53", -1.1, 0); gnd("R100", 0, 1.0); gnd("R97", -1.05, 0); gnd("R98", 1.05, 0)
+tap("C49", 1, 0, -1.2, 0.35); tap("C53", 2 if pos["C53", "2"][2] == "-4VA" else 1, 0, 1.0, 0.35)   # rails into their planes
+tap("TP1", 1, 0, -1.3, 0.35); tap("TP2", 1, 0, 1.3, 0.35)
+trk("USB_D-", (158.9, 41), (158.9, 78), w=0.2); trk("USB_D+", (159.35, 41), (159.35, 78), w=0.2)
 old = list(b.get_tracks()) + list(b.get_vias())
 if old: b.remove_items(old)
 made = b.create_items(items)
