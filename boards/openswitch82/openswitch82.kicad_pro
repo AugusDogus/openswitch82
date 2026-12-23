@@ -642,7 +642,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -651,7 +651,7 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
@@ -681,6 +681,17 @@
         "tuning_profile": ""
       },
       {
+        "clearance": 0.15,
+        "name": "POWER",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.35,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
@@ -693,6 +704,17 @@
         "priority": 0,
         "schematic_color": "rgb(211, 84, 0)",
         "tuning_profile": ""
+      },
+      {
+        "clearance": 0.2,
+        "name": "VIDEO",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.16,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       },
       {
         "name": "Video",
@@ -773,6 +795,58 @@
       {
         "netclass": "Sync sense",
         "pattern": "*VBIAS"
+      },
+      {
+        "netclass": "VIDEO",
+        "pattern": "IN?_Y"
+      },
+      {
+        "netclass": "VIDEO",
+        "pattern": "IN?_PB"
+      },
+      {
+        "netclass": "VIDEO",
+        "pattern": "IN?_PR"
+      },
+      {
+        "netclass": "VIDEO",
+        "pattern": "IN?_CV"
+      },
+      {
+        "netclass": "VIDEO",
+        "pattern": "OUT?_Y"
+      },
+      {
+        "netclass": "VIDEO",
+        "pattern": "OUT?_PB"
+      },
+      {
+        "netclass": "VIDEO",
+        "pattern": "OUT?_PR"
+      },
+      {
+        "netclass": "VIDEO",
+        "pattern": "OUT?_CV"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "+5VA"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "-4VA"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "GND"
       }
     ]
   },
