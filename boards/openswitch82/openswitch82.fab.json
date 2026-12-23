@@ -1,0 +1,9 @@
+{
+  "kind": "pcb",
+  "name": "OpenSwitch 8:2",
+  "source": "openswitch82.kicad_pcb",
+  "qty": 5,
+  "options": { "layers": 4, "thickness_mm": 1.6, "color": "black", "finish": "enig", "copper_oz": 1 },
+  "features": { "width_mm": 194, "height_mm": 125, "min_drill_mm": 0.3 },
+  "notes": "Outer dielectric 0.21 mm 7628 prepreg (0.2104 mm, Er 4.4): the 75 ohm video tracks depend on it. RCA jacks and SW2 are soldered by hand."
+}
