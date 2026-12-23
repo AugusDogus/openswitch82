@@ -1,0 +1,148 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "RCA_SameSky_RCJ-02x_Vertical"
+		(layer "F.Cu")
+		(descr "Same Sky RCJ-02x vertical RCA jack, https://www.sameskydevices.com/product/resource/rcj-02.pdf")
+		(tags "RCA phono cinch vertical jack")
+		(property "Reference" "REF**"
+			(at 0 -6.2 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "3d7f51da-c6c8-488c-bbf6-bf0e43407280")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "RCA_SameSky_RCJ-02x_Vertical"
+			(at 0 6.2 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "8fdd7715-16a3-40f0-a342-6a8eeb8cdae8")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0970f31a-b019-40cb-87e8-2fcd35f8d562")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa930f45-3c39-4482-96d8-9983634e4fac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field0" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "c59a2c5d-852b-4f85-90f5-3ffe19594787")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_arc
+			(start -4.75 -2.1)
+			(mid 0 -5.19)
+			(end 4.75 -2.1)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "eb7f14dd-0b5a-4655-ad4f-0d46cb919281")
+		)
+		(fp_arc
+			(start 4.75 2.1)
+			(mid 0 5.19)
+			(end -4.75 2.1)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cae1ffa8-401f-4e5f-b3f7-1795fffe9a4e")
+		)
+		(fp_rect
+			(start -6.9 -5.5)
+			(end 6.9 5.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "44db1394-1729-49e5-abeb-d6c06874663a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 4.15 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "5c434130-1474-4ae8-8f39-09e07a9b0a6c")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 5 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "154c0245-decd-4d2c-b660-25ea6d4f68a4")
+		)
+		(pad "1" thru_hole circle
+			(at 0 -1.6)
+			(size 2.55 2.55)
+			(drill 1.7)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "0ba3cf12-b1ac-4062-9cbb-992a5375d62d")
+		)
+		(pad "2" thru_hole circle
+			(at -5.15 0)
+			(size 3 3)
+			(drill 2)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "0e3d8687-b8e1-475c-a18a-fe73269b6dfb")
+		)
+		(pad "2" thru_hole circle
+			(at 5.15 0)
+			(size 3 3)
+			(drill 2)
+			(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
+			(remove_unused_layers no)
+			(uuid "2c816f4f-1f99-4b79-9067-bd9a6ab19295")
+		)
+		(embedded_fonts no)
+	)
+)
