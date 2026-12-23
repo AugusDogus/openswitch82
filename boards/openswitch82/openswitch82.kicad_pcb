@@ -255,6 +255,12 @@
 		(path "/eff235b3-9715-4c89-99be-f86bc8881637")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -488,6 +494,12 @@
 		(path "/94a7a13d-819f-4652-9e7a-68fbc57fc260")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -670,6 +682,12 @@
 		(path "/96c55c5f-4300-4b58-95d6-185f6e92c25e")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -852,6 +870,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/30748075-10ab-4090-9ca7-03628bca43f8")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -1040,6 +1064,12 @@
 		(path "/432ee6b1-df9b-4d0c-9e43-389e61370504")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1222,6 +1252,12 @@
 		(path "/9b7202ae-ce1f-49a2-8132-a61925dc24c1")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1404,6 +1440,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/07b4cf62-f8e0-4060-8040-39b6ea247536")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -1592,6 +1634,12 @@
 		(path "/7ccd14f2-3c0e-4634-9b73-1aa0ff9c07a2")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1774,6 +1822,12 @@
 		(path "/39aa99e2-cd5b-47eb-981a-1b95607c35cd")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1956,6 +2010,12 @@
 		(path "/43ef9a3b-b427-4a4d-90f1-3c38cf1e7d16")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2138,6 +2198,12 @@
 		(path "/04a20112-dec3-4b56-9a2a-05ba839e4c76")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2320,6 +2386,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/6540b8af-8f25-4cb7-a853-239f664bc66a")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2502,6 +2574,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/0cc7b0d6-2fc1-438a-9c95-f0c57d4e73ec")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2676,6 +2754,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/e8be98f5-c5eb-4f24-9f93-005d1e583a80")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2988,6 +3072,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/7a25f8e0-815a-4d2b-9f43-8978e0c219bd")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3157,6 +3247,12 @@
 		(path "/16902fe8-c491-4d8d-b762-0d41749e88da")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -3376,6 +3472,12 @@
 		(path "/a96a932b-3d7e-4a1a-ae53-039198b5b678")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -3517,6 +3619,12 @@
 		(path "/416b516d-f5c0-4cce-824e-d5f0ecab7e3b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3691,6 +3799,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/67eefcaa-ce66-46d6-b14d-6dcd4d05101d")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4003,6 +4117,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/9b0d3864-3e1a-4644-a8df-7ec41e5d7ebe")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4177,6 +4297,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/3c8e701f-0d06-43c5-a59b-46f897a11d25")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4489,6 +4615,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/cc0efea6-ffef-49e9-ad6e-2e82c8f6c340")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -4677,6 +4809,12 @@
 		(path "/29122f5c-0496-4850-be61-c810efc29581")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4859,6 +4997,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/508a0c01-8569-4364-9ef8-cd0fa9d188c8")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5033,6 +5177,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/850f5151-6c54-4338-820a-4b3849c3cb94")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5345,6 +5495,14 @@
 		(path "/1d2b9760-b8eb-40cc-aa23-050e41337b1c")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "11" "10" "9" "6" "16" "8" "7" "13" "14" "15" "12" "1" "5"
+					"2" "4"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5791,6 +5949,12 @@
 		(path "/374df311-f620-4889-a252-eaa6b65ef156")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5970,9 +6134,23 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*")
-		(path "/7899c6d5-ec79-4cdb-aee2-96a61592a1bb")
+		(path "/731357e8-b2a1-4450-a269-be6f70914e8a")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6377,6 +6555,20 @@
 		(path "/3db86f1a-6ca4-47ec-80f8-3899ec0cbde2")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6781,6 +6973,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/5808e43b-0c88-4524-9274-8c537f271105")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -6960,6 +7158,12 @@
 		(path "/1c769206-c27b-4250-b2f2-8a09403d480b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7485,6 +7689,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/1b577a2e-a67d-4e5b-ac60-65878163016d")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7667,6 +7877,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/93a5f8cc-4ca5-4483-8a27-ad764d68a805")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7849,6 +8065,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/4e6336e1-63ac-472c-bcb3-1a42016c2745")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8031,6 +8253,12 @@
 		(path "/8f6b03d2-a9f7-4734-b77b-f806df3740ed")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8213,6 +8441,12 @@
 		(path "/48196530-74b8-4db2-aefe-f4cae26aca48")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8446,6 +8680,12 @@
 		(path "/52b6008b-18d7-43d6-a7ec-501a13ca532a")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8620,6 +8860,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/cadbe033-0c23-4491-bd6c-ca6bcee3edef")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8911,6 +9157,12 @@
 		(path "/244ad3a0-6553-44fa-bede-679839a12d1f")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -9052,6 +9304,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/dd0769bd-9396-4e32-b7d7-40004a135eeb")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9226,6 +9484,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/63949534-9663-4a63-9750-b412534c30de")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9538,6 +9802,12 @@
 		(path "/e55580f9-ae9e-4c0f-b321-699a768c3f85")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9720,6 +9990,12 @@
 		(path "/1a4f7470-5ac3-4d82-bc6b-fd9892e78b1b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9894,6 +10170,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/be97e48d-afd8-4e95-98eb-34b526c5ae0b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10206,6 +10488,12 @@
 		(path "/c3a88160-05d0-4750-9f93-9fcfbb69ba66")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10388,6 +10676,12 @@
 		(path "/8afb046e-959e-4a68-9185-c8656624e440")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1" "5" "7" "4" "8" "6")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10793,6 +11087,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/94dc2880-e716-456f-bd92-18e134b234b7")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -10981,6 +11281,12 @@
 		(path "/23465f14-16bd-4d9b-a476-7a130e9ba316")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11214,6 +11520,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/0d2dad58-6b43-4c91-b7fc-8e62f2f802c8")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -11402,6 +11714,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/479ac6ec-64b8-4282-a765-4df13f39c44c")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11584,6 +11902,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/68ef60b3-bf97-4a5b-b5f6-db8354319a9a")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -11764,6 +12088,12 @@
 		(path "/c8ce39fe-24e5-4830-a71a-c6a8cf2194e9")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12076,6 +12406,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/0fb84f8e-2392-4e72-9d8d-9c5dbefcd8be")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12258,6 +12594,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/6d45318e-905a-4761-a03c-71cc079e804a")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12440,6 +12782,12 @@
 		(path "/111083c2-40cb-4b99-bc9f-b9278cbeef1b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12622,6 +12970,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/dae68e10-d00b-4de5-bc17-760e6a466b4e")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12804,6 +13158,12 @@
 		(path "/ae01ef7c-9efe-4705-8e08-0901a69e029b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12986,6 +13346,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/5b1f81c8-1f58-45bc-a2b7-bf824dc350b5")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13160,6 +13526,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/e3947a36-dd1f-47fb-ae3c-a50bba9e52a4")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13472,6 +13844,12 @@
 		(path "/b621aa5a-e1d1-46a4-b174-4fbccaa4f4d4")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13654,6 +14032,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/cf3b9bbf-2d78-40f5-bc97-536cb8b47e68")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13836,6 +14220,12 @@
 		(path "/02e53de4-bbfd-44dd-88b0-e5fecf61d855")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14018,6 +14408,12 @@
 		(path "/3f085bc6-ad60-4d1d-8c5b-e189c5c6943d")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14200,6 +14596,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/58b58bcb-fa41-482a-a8cd-00426f1fd9cf")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14382,6 +14784,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/62abbb2e-65f8-4ffa-bde6-9175b3f4d1af")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -14557,6 +14965,12 @@
 		(path "/9c15fbb1-a05a-4818-9934-706e13748c40")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -14797,6 +15211,12 @@
 		(path "/a82c86c0-ffca-4d12-889e-9bdcc02fb20e")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14979,6 +15399,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/98ed6de9-51a4-4d7f-afe7-7d8723d25300")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -15167,6 +15593,14 @@
 		(path "/a9574ac0-b74a-46e6-a46c-6cd8321cf4c4")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "11" "10" "9" "6" "16" "8" "7" "13" "14" "15" "12" "1" "5"
+					"2" "4"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15613,6 +16047,12 @@
 		(path "/3270b170-6042-4156-a151-de30c9c9a6ec")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15795,6 +16235,12 @@
 		(path "/0f70795a-98ef-43f0-a93b-bc44881a5a13")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15977,6 +16423,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/dd8588d3-3d87-4a94-88d1-0faab722e4ab")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -16165,6 +16617,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/cff62b07-b675-4155-bfd2-60e4c48c464f")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16347,6 +16805,12 @@
 		(path "/3b1b6760-6de2-4fa7-990b-cc4f8c89585d")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "2" "6" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16725,6 +17189,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/1ace11cc-bd95-40ee-beea-ad8736461565")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17037,6 +17507,12 @@
 		(path "/e23fe2a5-603a-46aa-bcea-cd12f1efbe8a")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17219,6 +17695,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/d0ac9203-91b3-4e80-a11d-7aa74513d9c0")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -17407,6 +17889,12 @@
 		(path "/a9465558-bd0d-4bee-acbd-b782b68f1ec2")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -17595,6 +18083,14 @@
 		(path "/40f628c5-809c-4223-b731-aac746516640")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "11" "10" "9" "6" "16" "8" "7" "13" "14" "15" "12" "1" "5"
+					"2" "4"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18033,6 +18529,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/a958f45c-5163-463d-ab51-a8bcfa62fde0")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18345,6 +18847,12 @@
 		(path "/04a8be27-f1e6-44dc-bfcf-85341d591c23")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18527,6 +19035,12 @@
 		(path "/b09a607b-3d23-4079-8f82-0ad4487fec80")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18701,6 +19215,12 @@
 		(path "/f8763d8e-c822-4987-a6c5-3d608ef78ae2")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19013,6 +19533,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/4843cf89-a287-4533-89e7-de330e525ff3")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -19201,6 +19727,12 @@
 		(path "/947453ab-21f7-4cc9-9fcf-463a42aab826")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19375,6 +19907,12 @@
 		(path "/eaaf62a7-651d-4926-a3ed-fd8b7499b753")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19687,6 +20225,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/fd08f4c1-2861-417a-b477-ca4b3b90aa44")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -19875,6 +20419,12 @@
 		(path "/9dc05c9a-36c0-41dd-a5e8-04da3224f41d")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20057,6 +20607,12 @@
 		(path "/0769df0f-0d8c-4e90-a334-8f8238b7b89c")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20231,6 +20787,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/0c4475b8-f005-4122-aee8-61def9dbb918")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20543,6 +21105,12 @@
 		(path "/756d7ef8-d16d-4a4f-bfbd-8d6a96e87a67")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -20731,6 +21299,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/5b7be7ea-f654-4471-9a00-d8f41b426939")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -20919,6 +21493,12 @@
 		(path "/baaedb03-1dc1-4dbe-ab8e-273cbe05a467")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21152,6 +21732,12 @@
 		(path "/341932b0-dd0f-4c4b-a8d8-3eab6cb2b643")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21334,6 +21920,12 @@
 		(path "/91e57b46-7895-4ad0-97f9-6d812bec66d5")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21516,6 +22108,12 @@
 		(path "/d0b32955-3c9a-4c58-928a-6b01a5d3508b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21690,6 +22288,12 @@
 		(path "/3319dd6f-95f8-4bda-9493-fed6c6d86744")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22012,6 +22616,12 @@
 		(path "/e85dd68d-2c1f-4c6f-86d6-657b1c9feeeb")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -22200,6 +22810,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/422e30d1-611c-4d5c-abe9-1fee26e6c620")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -22388,6 +23004,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/40fb12e8-effc-4f9a-96b9-07fb6879559e")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -22576,6 +23198,12 @@
 		(path "/39479ac5-3964-4e56-820f-ce79f8d80986")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22758,6 +23386,12 @@
 		(path "/29118d91-bf08-4d56-b67c-f744d1a35463")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22932,6 +23566,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/9b329b58-f4bc-4858-95a9-f10ed125426b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23244,6 +23884,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/4940e430-1933-4db7-9e9c-6dab40131b2d")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -23432,6 +24078,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/e72c5438-32e1-4807-807f-3edfd640be68")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23614,6 +24266,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/a6e42820-52b4-422c-a414-f71616f71088")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23796,6 +24454,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/80384d40-1d32-460b-93c0-4bc69e93d6d2")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -23984,6 +24648,12 @@
 		(path "/fdda3b22-6ce7-4cf0-b094-0631addc73b9")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -24164,6 +24834,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/9835f36c-4fb5-4b08-aac0-84e9a5d7c85e")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24476,6 +25152,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/0e4e5a3f-cf2b-4dc9-bd7d-fbf825efd98c")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -24664,6 +25346,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/c6afc5e9-53de-42ad-9a31-ad1fd9a96321")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24846,6 +25534,14 @@
 		(path "/1e23f4d3-b6a7-470f-9a0f-634b9a714660")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "11" "10" "9" "6" "16" "8" "7" "13" "14" "15" "12" "1" "5"
+					"2" "4"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25292,6 +25988,12 @@
 		(path "/231ce7cf-0e80-48c4-b00b-3de5d0115272")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "7" "2" "4" "6" "8")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25643,6 +26345,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/e6333d07-b21e-42db-ad04-8ef85025aed3")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25825,6 +26533,12 @@
 		(path "/f6301d38-7358-4900-b8ed-c32fc5f76ced")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26058,6 +26772,12 @@
 		(path "/7e630cd9-593e-4214-9c4d-506d63e2c0a1")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26240,6 +26960,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/cf511747-5bc5-48c0-b24c-4c4c1845e8f8")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26414,6 +27140,12 @@
 		(path "/63f1cc9c-b648-4446-9423-162fdb500368")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26726,6 +27458,12 @@
 		(path "/06be19b0-e66e-460f-8a67-56a2e65f53ce")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26908,6 +27646,12 @@
 		(path "/a95926ad-1184-4fd3-819a-5dea0cc0a9a8")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27090,6 +27834,12 @@
 		(path "/5d0b3b25-fe87-4ba1-868a-9d283e204c07")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27272,6 +28022,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/9c5d9ddb-0b43-4910-969d-322eed746a04")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27454,6 +28210,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/67a97974-9033-4738-a52e-5dc9523d4e8f")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -27642,6 +28404,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/18dac5ab-5120-4d60-b78c-2adbe844d3a3")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27816,6 +28584,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/fc14a538-c446-441e-9fe0-cf90330bf53f")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28128,6 +28902,12 @@
 		(path "/e31d7834-4018-48ad-8674-9b6610d0c98c")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28310,6 +29090,12 @@
 		(path "/fe6ddd42-eca4-4b2f-b8e0-9731ba813b61")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28492,6 +29278,12 @@
 		(path "/af6bc345-0b8f-4fd8-aad0-3642c79f6b1c")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28674,6 +29466,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/a274cd0b-cf37-4251-a428-8b1bac7461b5")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -28862,6 +29660,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/a21c29f0-8c8c-4e77-9707-602f193e2e5a")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29044,6 +29848,12 @@
 		(path "/bd82b023-c468-4ec2-a7d0-1715ef7007dd")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29213,6 +30023,12 @@
 		(path "/e0acc993-173d-472e-9428-6df5da1260ae")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -29440,6 +30256,12 @@
 		(path "/5a716774-272c-4dcf-83e2-fe17afbb6e8b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -29680,6 +30502,12 @@
 		(path "/26ef7600-6b57-412d-85aa-1507a07a775d")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29862,6 +30690,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/645905e3-83cf-42c9-9059-21d07447b717")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30044,6 +30878,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/d928a3c6-d223-4962-98dc-d62e87347d7c")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -30232,6 +31072,12 @@
 		(path "/d0600dde-fe6b-4f86-a3bb-919cb20db52f")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30414,6 +31260,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/77defedb-fe99-4015-a1c2-13b036b2f1b2")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30596,6 +31448,12 @@
 		(path "/378ad83a-b81b-498d-8bb2-9c400e917018")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30778,6 +31636,12 @@
 		(path "/63731134-ef0d-4663-a2b3-5ae76d2aacb0")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -30958,6 +31822,12 @@
 		(path "/a6a21a56-1d0b-4696-bf2f-02b7d1aa78c3")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31270,6 +32140,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/f4862975-7622-475d-a87c-9eee2a0d88c1")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -31458,6 +32334,12 @@
 		(path "/bea6e0f9-ae96-4da6-8ab6-a1ae58d56814")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31640,6 +32522,14 @@
 		(path "/d0525ff0-d842-4abf-b1bd-f303126c9c94")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "11" "10" "9" "6" "16" "8" "7" "13" "14" "15" "12" "1" "5"
+					"2" "4"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32086,6 +32976,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/69ba7576-d46e-495c-ba6e-65089023782d")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -32274,6 +33170,12 @@
 		(path "/c87504a6-71a7-4499-ae3b-ddf3b25bd349")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -32462,6 +33364,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/f9b05ac9-ee41-45d3-b1ee-2f5b2d34e503")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32636,6 +33544,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/d65dd466-d7b0-4a5a-8fc5-b8c6dbcde96c")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32940,6 +33854,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/4d56aa22-1353-4bfc-87cb-937323eeb8d9")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33252,6 +34172,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/3ff1591a-d5ec-4736-88a7-bc80e843be83")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33434,6 +34360,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/a43c6e8c-5f34-4391-96fe-1b8eae121240")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -33622,6 +34554,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/3fd01ec3-dfef-4dfd-98d6-9b0d49d5b96b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -33802,6 +34740,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/7966b6b8-5329-422a-98f3-89c86bf84b2f")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34106,6 +35050,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/6e1a86d4-a45e-4519-a2dc-fe12e4b4e0f3")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34418,6 +35368,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/53280552-4c35-43e3-97b2-8182597f0944")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34600,6 +35556,12 @@
 		(path "/77e1e8c2-43b9-426c-acd7-092aca702e4b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34782,6 +35744,12 @@
 		(path "/77176032-e27e-438b-b384-bb6ca3df75cb")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34964,6 +35932,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/21da6f0d-011d-4408-a380-7bafeb5e3553")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35146,6 +36120,14 @@
 		(path "/2ce792d5-123e-47e7-92d4-c9818c698dca")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "11" "10" "9" "6" "16" "8" "7" "13" "14" "15" "12" "1" "5"
+					"2" "4"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35592,6 +36574,12 @@
 		(path "/023c49f4-44f6-42b8-989d-4cf2808fb4c5")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35766,6 +36754,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/26423fc5-d223-4145-a1f1-d5b1f29d00e8")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36078,6 +37072,12 @@
 		(path "/fe88788c-b227-4c51-8e3d-3bcb1205891f")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36260,6 +37260,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/a172ba7a-7857-4d62-9a81-d1e418b8009a")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -36448,6 +37454,12 @@
 		(path "/c806ba1c-017c-4bb7-a6d3-192107e0b013")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36630,6 +37642,12 @@
 		(path "/c088c286-8d3f-4b32-8365-3ebbb95cce39")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -36818,6 +37836,12 @@
 		(path "/2af809a3-f732-4091-8f6b-9a8ab482f8e6")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37051,6 +38075,12 @@
 		(path "/5d9895d8-258c-4df4-a1ff-5a524a03f402")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37233,6 +38263,12 @@
 		(path "/9b82ec34-99f3-4fb4-9e74-ab079979e51b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37415,6 +38451,12 @@
 		(path "/fedeac90-0009-4e1e-90fe-9fd932a17b80")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37589,6 +38631,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/004838dd-dbdf-43e9-96aa-e28ff3d71b0b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37901,6 +38949,12 @@
 		(path "/57ed9876-7b9c-4369-833b-71b5055e8b3a")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38083,6 +39137,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/334882f5-8171-4f65-aa10-aec379137942")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -38271,6 +39331,12 @@
 		(path "/c375a072-addc-4751-a498-1922a2ffe053")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38453,6 +39519,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/0dc1e11c-a651-419d-ab9d-106f005b6112")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38635,6 +39707,12 @@
 		(path "/a777187d-057f-455a-bc43-3174ef7b05e4")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38817,6 +39895,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/67a4f2a5-e3cd-49ac-9913-ef9e32e7b8f2")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -39005,6 +40089,12 @@
 		(path "/ef028c85-0e88-41d3-889f-8e342796528e")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39187,6 +40277,12 @@
 		(path "/ba1be765-67cb-431f-9ad5-2af8618f1a6e")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39420,6 +40516,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/79a260c3-4206-456c-86bf-005e35686121")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -39600,6 +40702,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/6acd33f7-fd42-4b3a-9430-aaa3a9ebe00d")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39904,6 +41012,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/dc75b462-dca4-48dd-8e3e-794287e70853")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40208,6 +41322,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/964f0c6c-6e64-4fe2-b95d-23fc26f610a4")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40520,6 +41640,12 @@
 		(path "/dec25bc8-b7f2-4284-9f9c-0d610788e327")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40694,6 +41820,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/938c2cf4-c944-4e17-9984-bf840de8f8df")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41006,6 +42138,12 @@
 		(path "/b592068e-29f8-48a1-a3e3-caadb245f738")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41188,6 +42326,12 @@
 		(path "/31f5b17e-eca8-442e-ba68-08c5e34f47f3")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41370,6 +42514,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/69bafac0-b299-41fa-aed8-871b5d1b266a")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41544,6 +42694,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/b4811892-acb1-4e67-a123-683078a0183b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41856,6 +43012,12 @@
 		(path "/1a52de89-fcc6-40f8-901e-b06a55281892")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42030,6 +43192,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/31399b83-a066-4fb0-809b-808840da710a")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42342,6 +43510,12 @@
 		(path "/c51b6926-2f46-4efe-b5e0-54ab678d5ff3")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42524,6 +43698,12 @@
 		(path "/bf94f287-76a8-4d56-afba-f36bb816f448")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42706,6 +43886,12 @@
 		(path "/3957c245-6176-4abe-8d40-5b35f9d00f63")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42880,6 +44066,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/d8cfdac9-e711-4d18-a748-8311d80eee6d")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43192,6 +44384,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/7a8bcc91-e117-4ec4-b4c8-b2d4f18aaff3")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -43380,6 +44578,12 @@
 		(path "/e57f9cb7-a61f-401f-b2a4-b5272ce365b0")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43554,6 +44758,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/dbbefa64-6fcf-4480-ac36-bb6241e0f6c6")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43866,6 +45076,12 @@
 		(path "/52f4c916-b64e-4337-acbf-4727c92ec531")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44048,6 +45264,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/f689f1cc-0495-4cd0-b9de-1296fb77229d")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44230,6 +45452,12 @@
 		(path "/f0899778-c487-49cd-9c63-942abd281f97")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44391,6 +45619,12 @@
 		(path "/dfe71f09-eeaf-48eb-b137-9ed9d433ddb3")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -44532,6 +45766,12 @@
 		(path "/3639a342-ad21-428b-b0e5-dce1c4880b64")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44765,6 +46005,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/c5fb480e-d1f0-4340-b76e-6d1d60861bf3")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44947,6 +46193,12 @@
 		(path "/79e61cc9-f9dd-4e6e-8434-0c2aa6a9705c")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1" "5" "7" "4" "8" "6")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45352,6 +46604,12 @@
 		(path "/1b4df4db-d596-440c-a5b5-d092e4d2ed68")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45650,6 +46908,12 @@
 		(path "/5095ebb5-b319-43de-8f59-131c2c6163a7")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1" "5" "7" "4" "8" "6")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46055,6 +47319,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/a0f3bffc-de5f-48e9-a89c-f9336923274c")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46229,6 +47499,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/c5cf91c3-2a71-48d7-aa33-f586d27669d2")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46541,6 +47817,12 @@
 		(path "/6a14c4f8-4d6c-4f06-83b7-e72c84bfa599")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46723,6 +48005,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/cee56a0a-2ad6-4d6b-a0b9-11a6148f32fd")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -46911,6 +48199,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/af0f1c3f-6acc-49d9-b69c-ac4d5aeffbcb")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47085,6 +48379,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/366c0dfe-8a2b-4f74-84a5-3bc8918153e1")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47397,6 +48697,12 @@
 		(path "/7f911745-2910-40be-b0e9-03b7b354fb52")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47579,6 +48885,12 @@
 		(path "/930fbb81-b46b-4841-b085-56bb01e85b83")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47761,6 +49073,12 @@
 		(path "/b58b8cb6-6584-40b3-9a01-c984fac180f6")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47943,6 +49261,12 @@
 		(path "/70216069-7e52-4d4d-b4f6-6c2ef187a661")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48125,6 +49449,12 @@
 		(path "/610e3d26-52f6-464d-a634-8e8f3e0c445c")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48307,6 +49637,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/dddf7f64-2dd4-4e76-b119-a79e1bb84475")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48489,6 +49825,12 @@
 		(path "/23843571-3545-4116-bf5c-4334e73a53ba")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48671,6 +50013,12 @@
 		(path "/7389e496-2e62-4c3c-bdc4-c658a8eae33d")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48853,6 +50201,12 @@
 		(path "/07bb0202-477c-4952-8ecb-6f918828e11b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49035,6 +50389,12 @@
 		(path "/f31e6b39-3334-4cf4-9b29-8edfac6707ad")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49217,6 +50577,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/942f9f81-13c8-4895-9c3c-ed4f2fe3deb2")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -49405,6 +50771,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/0cc7ebf3-4df4-44e4-adfb-5e95b05fe6a6")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -49593,6 +50965,12 @@
 		(path "/686f538f-a7e1-475b-b90c-62c37a3fc7f6")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1" "5" "7" "4" "8" "6")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49990,6 +51368,14 @@
 		(path "/62d80f69-5754-45bf-bb26-811372440f15")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "B1" "B12" "A1" "A12" "A9" "B4" "B9" "A4" "A5" "B5" "A7" "B7"
+					"A6" "B6" "A8" "B8"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50464,6 +51850,12 @@
 		(path "/9d568908-ec48-40f8-9814-84c546f93677")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "6" "8" "7" "2" "9" "4" "5" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50847,6 +52239,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/c32286e0-56df-4ffc-94c4-4dd627014d9b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51150,6 +52548,12 @@
 		(path "/f41ed869-6410-4b3e-badc-e6fa617e46e3")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51537,6 +52941,12 @@
 		(path "/74d3d716-fb00-49a8-8431-38d41bbfb8c6")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51719,6 +53129,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/ec2a7853-18cd-4753-920b-0779fc1e2ee7")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51888,6 +53304,12 @@
 		(path "/5175cbd5-835d-49f2-8a48-53c574e72142")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -52128,6 +53550,12 @@
 		(path "/adf02632-289d-441b-a17f-55ef7c50568a")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52310,6 +53738,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/1b71b948-5295-4f8e-9d4b-ee869f3534ce")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52492,6 +53926,12 @@
 		(path "/3cd69b36-c31c-4d18-91cf-d47efab5ffa8")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52666,6 +54106,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/c01374ba-66a8-4c8f-97d3-634332df6b25")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52978,6 +54424,12 @@
 		(path "/9fcc9fb9-62d2-470b-8b4d-f2f86c9c280e")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -53152,6 +54604,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/97d30c0e-41d3-4b00-a03e-63c1096311f1")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -53464,6 +54922,12 @@
 		(path "/ec4b4b89-f0a0-49e4-ae31-a00f2d84d0b5")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -53633,6 +55097,12 @@
 		(path "/ef1f9b60-1e24-40a0-920f-4ba481314adb")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -53873,6 +55343,12 @@
 		(path "/f9bbd4a9-aa98-469d-a132-5e1b67782f7e")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54055,6 +55531,12 @@
 		(path "/58d97c4e-03b1-4087-885b-a80219a21ced")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54237,6 +55719,12 @@
 		(path "/67dac924-c8a6-45ab-90eb-d9f070381efe")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54419,6 +55907,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/92ab0ffc-07d3-4ef6-8db3-16118f7c559f")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54601,6 +56095,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/a24d32c9-7fa8-4ac0-9d5a-884e8a65aaa6")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -54781,6 +56281,12 @@
 		(path "/d5cd1017-8e90-4ca3-af39-ae7425a70805")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55093,6 +56599,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/bb09462c-ce98-4080-859c-f2842075d20b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55275,6 +56787,12 @@
 		(path "/0c2b9a15-1f29-444d-90b5-059ef2fb47d8")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55457,6 +56975,12 @@
 		(path "/54345166-317c-4b03-88e9-8c1fe31a5056")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55631,6 +57155,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/73df84e2-bbc9-4ef9-8128-51d790c72a9b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55935,6 +57465,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/b815d822-d23f-40c2-b0f4-4d86bc9742af")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56239,6 +57775,12 @@
 		(path "/f0d5539a-d1ed-442a-b710-dd4e31b447d4")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56543,6 +58085,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/b5f75907-2a7b-48c9-8da6-b32c3a42d825")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56855,6 +58403,12 @@
 		(path "/b8db5f92-01e7-4c6b-a348-78f9bbb38f2d")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57029,6 +58583,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/f6920d3b-afb1-4c12-825f-de9cd7f7225f")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57341,6 +58901,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/e1038fc7-de26-496f-8c00-ab4caeaf3c37")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57523,6 +59089,12 @@
 		(path "/27b54a6a-49cd-43d7-8bbf-941673071f92")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57705,6 +59277,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/28e2661f-a450-44a7-bc8c-4e03e810d8e7")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57887,6 +59465,14 @@
 		(path "/1aa8987b-613b-4aa2-bdc2-4d1af259ff5c")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "11" "10" "9" "6" "16" "8" "7" "13" "14" "15" "12" "1" "5"
+					"2" "4"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -58333,6 +59919,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/91db2305-a147-4743-8842-e9fa7030c2c7")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -58515,6 +60107,12 @@
 		(path "/348e3e70-40fa-49d6-a784-8de86db7c4a5")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -58697,6 +60295,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/4c97c764-a6da-4770-85bb-edefc1b60fcb")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -58871,6 +60475,12 @@
 		(path "/29ec77cb-a106-4ddb-824a-ee97d17787f0")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59183,6 +60793,12 @@
 		(path "/9ed7edfc-2d5d-4f92-85fe-2b1d5675894e")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59365,6 +60981,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/0af5c325-f2ae-49e7-886c-2e6dbc52c5e9")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59539,6 +61161,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/18e107cf-e8e2-4ed5-a350-f293bf32ca3f")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59851,6 +61479,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/6fa82ee2-0904-4929-8395-0c0a7a553707")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -60025,6 +61659,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/6368b6a2-ca9a-45e1-89c6-e187f82aed69")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -60324,6 +61964,12 @@
 		(path "/c319701e-a042-4f8a-b6e6-6535f42e4662")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -60564,6 +62210,14 @@
 		(path "/d0b31865-adfc-44ad-be3a-9887f581c156")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "11" "10" "9" "6" "16" "8" "7" "13" "14" "15" "12" "1" "5"
+					"2" "4"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -61010,6 +62664,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/4d88ac99-a1d2-4a89-88c8-26ad823d88b6")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -61198,6 +62858,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/fd74ff24-1db4-4995-915d-a0fb2bded86a")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -61380,6 +63046,12 @@
 		(path "/6301557b-c7f8-4654-b391-7f2bad5722c2")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -61562,6 +63234,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/2925683c-ec8b-4714-9025-2d1629b2c581")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -61750,6 +63428,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/cc4b70f9-0951-4c8e-bb66-fe1b0671707c")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -61932,6 +63616,12 @@
 		(path "/5b3ac6e0-8b4d-4329-bb9e-9318a02ed678")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -62114,6 +63804,12 @@
 		(path "/094d6b28-2bec-44c5-a871-af7c05d71e5b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -62296,6 +63992,12 @@
 		(path "/3a9b1e8f-c44a-4c00-8500-9f0b0e0c8bba")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -62470,6 +64172,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/faca8566-4fee-45fd-8d2b-1c6513f5b2c4")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -62782,6 +64490,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/5d1a1fbf-9919-4cb7-8f19-6165f4d81f82")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -62970,6 +64684,12 @@
 		(path "/35a7d28f-1a7f-400e-845f-fd8fd4977357")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -63158,6 +64878,16 @@
 		(path "/6f0b7726-d874-4a96-b591-3baf666cbdf8")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "7" "44" "5" "6" "2" "3" "4" "18" "19" "20" "39" "40" "41" "42"
+					"43" "45" "46" "21" "22" "25" "26" "27" "28" "1" "24" "48" "35" "47"
+					"23" "9" "8" "36" "10" "11" "12" "13" "14" "15" "16" "17" "29" "30"
+					"31" "32" "33" "34" "37" "38"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -63520,9 +65250,9 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U10-PF0-Pad5)")
+			(net "LED1")
 			(pinfunction "PF0_5")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "d4a0451d-0db9-4dc9-aad3-59b77ebe50cb")
 		)
 		(pad "6" smd roundrect
@@ -63530,9 +65260,9 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U10-PF1-Pad6)")
+			(net "LED2")
 			(pinfunction "PF1_6")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "fd425d2b-b19f-4828-8b28-0dc7e45e4aa8")
 		)
 		(pad "7" smd roundrect
@@ -63570,9 +65300,9 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U10-PA0-Pad10)")
+			(net "LED3")
 			(pinfunction "PA0_10")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "8fc01338-4443-4d2c-8328-aaa4c4cf205c")
 		)
 		(pad "11" smd roundrect
@@ -63590,9 +65320,9 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U10-PA2-Pad12)")
+			(net "LED4")
 			(pinfunction "PA2_12")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "f78f6fe6-732d-47c1-985b-b5c5cd842a35")
 		)
 		(pad "13" smd roundrect
@@ -63730,9 +65460,9 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "LED1")
+			(net "unconnected-(U10-PB13-Pad26)")
 			(pinfunction "PB13_26")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "80d35bff-b54f-4584-beaa-b945bc7b0ee2")
 		)
 		(pad "27" smd roundrect
@@ -63740,9 +65470,9 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "LED2")
+			(net "unconnected-(U10-PB14-Pad27)")
 			(pinfunction "PB14_27")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "a6f0eadb-f2f0-4c2f-a0d7-afc777f579cd")
 		)
 		(pad "28" smd roundrect
@@ -63750,9 +65480,9 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "LED3")
+			(net "unconnected-(U10-PB15-Pad28)")
 			(pinfunction "PB15_28")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "d12a564b-0051-45ac-a087-b7139d4eb3e9")
 		)
 		(pad "29" smd roundrect
@@ -63760,9 +65490,9 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "LED4")
+			(net "unconnected-(U10-PA8-Pad29)")
 			(pinfunction "PA8_29")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "1db5b140-b258-4702-bb77-cdbaf1ef38c6")
 		)
 		(pad "30" smd roundrect
@@ -63850,7 +65580,7 @@
 			(size 0.3 1.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "LED5")
+			(net "LED8")
 			(pinfunction "PA15_38")
 			(pintype "bidirectional")
 			(uuid "1f97a511-e025-4be0-a0ec-d426d1642b3d")
@@ -63860,7 +65590,7 @@
 			(size 0.3 1.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "LED6")
+			(net "LED7")
 			(pinfunction "PB3_39")
 			(pintype "bidirectional")
 			(uuid "0d98bc43-cd02-4174-b3c6-f38fcb79683e")
@@ -63870,7 +65600,7 @@
 			(size 0.3 1.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "LED7")
+			(net "LED6")
 			(pinfunction "PB4_40")
 			(pintype "bidirectional")
 			(uuid "597e485b-371f-4680-a51b-3e5dd7ee4817")
@@ -63880,7 +65610,7 @@
 			(size 0.3 1.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "LED8")
+			(net "LED5")
 			(pinfunction "PB5_41")
 			(pintype "bidirectional")
 			(uuid "b9a80aab-f5e0-4b4b-9520-3acd6aa3bde1")
@@ -64064,6 +65794,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/602e25bf-7cce-4b1b-8701-5548b55bd047")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -64246,6 +65982,12 @@
 		(path "/67bce05c-f308-43de-96f6-006183674b74")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -64407,6 +66149,12 @@
 		(path "/cde8913e-ded8-4a7f-b1e0-b7debc9aeeac")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -64548,6 +66296,12 @@
 		(path "/a0461856-dbef-40ee-9b9b-7bc18b95a2b6")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -64736,6 +66490,12 @@
 		(path "/16bc3f0a-4b96-472c-83d1-ca8fdbc095be")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -64918,6 +66678,12 @@
 		(path "/3d5031ef-35ca-4874-b8f3-11df3c551fc5")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -65092,6 +66858,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/632cd95f-3803-45da-8463-85dc96bcc84b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -65404,6 +67176,12 @@
 		(path "/c4e4c52c-d4a8-4baa-bdec-7051cab41f0b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -65586,6 +67364,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/bb9e2d07-4205-492f-b64e-9b7002a58d65")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -65760,6 +67544,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/210e9b45-8523-4f81-bf32-aeb21110a764")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -66064,6 +67854,12 @@
 		(path "/aaa79d8b-f0ae-488d-b375-fd960a79b6bd")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -66376,6 +68172,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/cccd2304-6447-4583-850e-eababd025812")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -66558,6 +68360,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/b56778c7-f11c-490b-a775-53489aa49806")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -66740,6 +68548,12 @@
 		(path "/925f022e-b627-4807-90c1-d3a5c30bc415")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -66928,6 +68742,12 @@
 		(path "/d54c141a-1a9b-4925-9feb-fec5789d3469")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -67110,6 +68930,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/42d81130-dd88-4385-83f7-d2a5711fa637")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -67285,6 +69111,12 @@
 		(path "/4e27ac98-6ab6-4aef-9fbf-78544dd23fe1")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -67525,6 +69357,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/b6754efe-744a-41e2-a566-01fca97bb621")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -67707,6 +69545,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/e5564f9c-c0cb-4e0a-94c5-15d017af37c7")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -67895,6 +69739,12 @@
 		(path "/1f16001b-8f7d-492f-bf02-593b795b4c58")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -68128,6 +69978,12 @@
 		(path "/da483006-9e66-4217-b3c7-7095ee100828")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -68310,6 +70166,12 @@
 		(path "/67aa9a1b-5950-4ac5-85ab-609cf08c2cc3")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -68492,6 +70354,12 @@
 		(path "/3313be31-8330-4305-ad4e-312422d72fee")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -68674,6 +70542,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/61067095-eb76-4df2-85f3-4e39b84f994e")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -68862,6 +70736,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/722d7d94-37cb-43d9-853a-fda4288b5c80")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -69036,6 +70916,12 @@
 		(path "/c1123e4a-e9ff-4f4a-9125-9b0e51ecc33b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -69348,6 +71234,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/29c7ef53-65c3-4844-a831-cef6b4c99437")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -69522,6 +71414,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/31506691-e425-4234-af16-504475f794a1")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -69826,6 +71724,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/cfa75397-e6e1-4ed5-9cb8-27654e875e03")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -70138,6 +72042,12 @@
 		(path "/08d9479a-b429-48e4-8060-5f271675587b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -70320,6 +72230,12 @@
 		(path "/a3190326-ffc2-40d5-a8f6-caed272e0e5a")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -70502,6 +72418,12 @@
 		(path "/b942b443-0e68-4564-80d9-befe1f993f78")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -70684,6 +72606,12 @@
 		(path "/cbcec547-1d37-4bc5-96bc-3d0a3227e3e3")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -70866,6 +72794,12 @@
 		(path "/8eb3d1f0-1155-4fbe-8a3b-019bf4897e38")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -71048,6 +72982,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/73291611-dd54-437a-99de-c066777cb0e5")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -71222,6 +73162,12 @@
 		(path "/78f63cef-4a1b-43b3-880d-2f870cfe84f0")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -71534,6 +73480,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/722b203c-38e8-4fa6-b328-1b9b2c3beb1a")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -71722,6 +73674,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/5c04ac8d-b245-4034-9a65-e9cf0a1e0b32")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -71910,6 +73868,12 @@
 		(path "/add7df07-93b2-4ba2-873f-a471e34e1f76")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -72092,6 +74056,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/e00aaba0-fcb9-4acc-a3c2-732419bc3725")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -72274,6 +74244,12 @@
 		(path "/aa6c2816-88e2-4dbb-9cfd-99606a57028e")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -72456,6 +74432,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/6c2f057c-5f89-4b53-9fc6-0ab8da8e8e5d")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -72644,6 +74626,12 @@
 		(path "/8f863354-db08-491e-96c0-3d43ad03e478")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -72877,6 +74865,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/43714354-a744-4120-939d-446cf767d096")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -73065,6 +75059,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/b19a4e2a-e536-4466-8b8a-7c946bc7e90b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -73247,6 +75247,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/e5f288c3-ad8b-4195-a1bb-7eed5536fe03")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -73421,6 +75427,12 @@
 		(path "/3049f6e0-447d-42ba-95eb-c4bfba3bf5b9")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -73733,6 +75745,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/37691211-f79b-45f6-a3ec-d28ccbf3a18b")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -73921,6 +75939,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/2a0130ea-2048-4bbc-b5b1-f6728e38a72a")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -74109,6 +76133,12 @@
 		(path "/e52ed848-e80e-4b85-8914-89d155fe200d")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -74291,6 +76321,12 @@
 		(path "/0e9ce898-31b9-46fc-9fb1-766b41e68e16")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -74471,6 +76507,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/e95fbd76-8b67-4f4b-8f8d-beafa24febce")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -74783,6 +76825,12 @@
 		(path "/530b86fe-a401-4dee-afe6-b2d18ab785da")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -74965,6 +77013,12 @@
 		(path "/dd70cddc-d2d7-43c6-b606-86f843349b37")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -75147,6 +77201,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/d0063bfd-b949-43e5-882c-742806d752f7")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -75335,6 +77395,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/bef0f03b-9e25-4896-822a-03f60a86df8d")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -75517,6 +77583,12 @@
 		(path "/ca741d15-4de8-46f3-851a-b30ed8e71915")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -75699,6 +77771,12 @@
 		(path "/e003fd4f-fef5-4108-8951-8e8e176a0b85")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -75873,6 +77951,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/be2dfbcd-686a-4e29-b03b-7463fd9da2e3")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -76185,6 +78269,12 @@
 		(path "/cab28c42-262a-4622-8d10-4aa309002955")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2" "4" "5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -76611,6 +78701,12 @@
 		(path "/b1121560-14cd-4214-a325-e9b8999db08a")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -76785,6 +78881,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/4e9591f4-59e3-44bb-9329-a0f0db723ff2")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -77097,6 +79199,12 @@
 		(path "/2b1b4d7d-0849-4575-8c97-720ff076b23b")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -77271,6 +79379,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/91888cbe-ade1-4d6d-85c8-f96605825d23")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -77583,6 +79697,12 @@
 		(path "/49a65f2e-d171-4e05-822d-b6d60d288294")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -77765,6 +79885,12 @@
 		(path "/f4fe59fb-4158-4a0f-9270-ca28ce345fcb")
 		(sheetname "/")
 		(sheetfile "openswitch82.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -77953,6 +80079,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/502fa556-ad2f-412f-becd-b32580cfacbc")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -78135,6 +80267,12 @@
 		(path "/148dc939-960b-462a-b125-057b1c127555/d91877c9-b42c-4482-965b-9dffa5d71a76")
 		(sheetname "/Inputs/")
 		(sheetfile "inputs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -86082,814 +88220,6 @@
 		(uuid "f586803a-df42-4b75-8eaf-2895dd91f61b")
 	)
 	(segment
-		(start 197.25 62.163682)
-		(end 197.25 62.8375)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "000063c8-4092-4115-bd64-a0ecb9213b75")
-	)
-	(segment
-		(start 195.8375 64.25)
-		(end 195.5875 64)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "07116aff-c521-4099-b2c4-f0e3e18e15f2")
-	)
-	(segment
-		(start 193.875 64)
-		(end 193.920263 64.045263)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "10eb4528-2c9e-4d7d-8466-68674a633b91")
-	)
-	(segment
-		(start 196.076876 62.587577)
-		(end 195.8375 62.826953)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "1162fcf0-0e1f-4e30-a5c3-05fc6495e27a")
-	)
-	(segment
-		(start 204.1625 63.74458)
-		(end 204.1625 64.25)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "1265d96f-620b-4a98-92ba-fee10ba0c86e")
-	)
-	(segment
-		(start 197.320853 61.195853)
-		(end 197.320853 62.092829)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "1a7f64d3-5e7a-4f3d-a35e-1eb08cc2750b")
-	)
-	(segment
-		(start 191.075107 78.250107)
-		(end 192 79.175)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "20426138-70c0-47c7-9076-fd21a575459d")
-	)
-	(segment
-		(start 190.795375 58.395375)
-		(end 190.795375 52.772788)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "20e88420-41fe-4a14-b885-5e1f4a7bc4f4")
-	)
-	(segment
-		(start 205.143453 81.556968)
-		(end 206.800421 79.9)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "2a660ce4-1373-4954-abac-990d3d9c94a6")
-	)
-	(segment
-		(start 196.076876 62.587577)
-		(end 196.076876 61.619302)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "3113d037-742b-4a7e-87f5-7e87eba7d8f2")
-	)
-	(segment
-		(start 208.3073 148.9177)
-		(end 208.3073 136.562208)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "31316bd7-2810-4162-9167-90dc7d035645")
-	)
-	(segment
-		(start 193.925 68.25)
-		(end 195.8375 68.25)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "371017b7-7eac-4313-ba20-2dad7981f669")
-	)
-	(segment
-		(start 197 60.875)
-		(end 197.320853 61.195853)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "38411ead-4e7d-4a49-aae7-202b018412b5")
-	)
-	(segment
-		(start 195.5875 64)
-		(end 193.875 64)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "3ecbd8fc-f823-43a9-bc4c-9b07f9459c35")
-	)
-	(segment
-		(start 192.4 60)
-		(end 190.795375 58.395375)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "4714a85e-f052-4526-b305-bdc23b82eff3")
-	)
-	(segment
-		(start 198.482169 85.782169)
-		(end 200.302077 85.782169)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "58a1c509-2b30-4b05-a66e-370a5cb31142")
-	)
-	(segment
-		(start 193.920263 67.693028)
-		(end 193.875 67.738291)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "6111eefd-a9bc-4f82-ba59-c8ef99bea87f")
-	)
-	(segment
-		(start 207.300066 75.395217)
-		(end 207.4375 75.257782)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "6136e24c-4de9-4c15-96fb-a492adcf1fec")
-	)
-	(segment
-		(start 208.3073 124.345414)
-		(end 208.3073 106.508894)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "625a5c52-fc88-4c3e-a8de-7e43fd28be68")
-	)
-	(segment
-		(start 201.886527 74.238473)
-		(end 203 73.125)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "6b597782-fb7d-4b7b-b0eb-3e440c2ac5bb")
-	)
-	(segment
-		(start 202.7 79.113515)
-		(end 202.7 78.425)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "6be52bd1-40f7-4da9-b634-88007d250b95")
-	)
-	(segment
-		(start 196.076876 61.619302)
-		(end 196.561014 61.135164)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "6c9511ee-db04-48fb-ab49-1d0195367444")
-	)
-	(segment
-		(start 207.916241 62.27949)
-		(end 207.432103 62.27949)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "741f2c4a-c718-4106-b8d8-f6611e4b5556")
-	)
-	(segment
-		(start 204.57129 63.33579)
-		(end 204.1625 63.74458)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "7581e8b7-306d-46a9-9f2e-3ac894b4211d")
-	)
-	(segment
-		(start 190.795375 52.772788)
-		(end 191.443163 52.125)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "7962b3f9-e35e-4a3f-99fc-e118b99c4088")
-	)
-	(segment
-		(start 196.561014 61.135164)
-		(end 197 60.875)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "7cf84571-8a1f-47b9-a3bf-db1d2e7cc47f")
-	)
-	(segment
-		(start 200.302077 85.782169)
-		(end 201.22634 84.857906)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "7e455343-f63f-435c-9c13-61de78ad909d")
-	)
-	(segment
-		(start 197.320853 62.092829)
-		(end 197.25 62.163682)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "7e777b0d-ee6f-476a-868f-3fcd37021011")
-	)
-	(segment
-		(start 201.886527 78.425)
-		(end 201.886527 74.238473)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "850c95ba-71e1-4133-aa64-9d4788aff1fa")
-	)
-	(segment
-		(start 207 150.225)
-		(end 208.3073 148.9177)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "885583ed-a45d-48ce-991a-683c31936c78")
-	)
-	(segment
-		(start 201.886527 78.425)
-		(end 201 78.425)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "97210015-3b8e-456d-a053-ad7c20ca0473")
-	)
-	(segment
-		(start 193.875 67.738291)
-		(end 193.875 68.2)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "978b05c8-e309-4975-9b43-b8ce26d381ad")
-	)
-	(segment
-		(start 206.529847 63.181746)
-		(end 206.125 63.586593)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "9ce60141-ac7c-4441-a07d-6e9134eb1cd3")
-	)
-	(segment
-		(start 195.8375 62.826953)
-		(end 195.8375 64.25)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "a62ef253-6238-4155-a390-278f371ea905")
-	)
-	(segment
-		(start 197.3 84.6)
-		(end 198.482169 85.782169)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "aa250611-9cfb-4226-9c8f-1de10c50706b")
-	)
-	(segment
-		(start 191.443163 52.125)
-		(end 191.6 52.125)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "aa47f67d-c711-4798-a74a-675780b40bdd")
-	)
-	(segment
-		(start 193.392113 60.034852)
-		(end 193.357261 60)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "ab124cd9-0f7d-4a3b-8c2a-fc63987c1331")
-	)
-	(segment
-		(start 206.529847 63.181746)
-		(end 205.45154 62.10344)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "ad5cbaa4-9047-4252-8f01-7bdac93850d0")
-	)
-	(segment
-		(start 205.143453 81.556968)
-		(end 202.7 79.113515)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "b80b6ffe-af63-4a18-aed5-3c521175e79f")
-	)
-	(segment
-		(start 201.22634 84.109693)
-		(end 202.63474 82.701293)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "ba2adf7e-76d0-4bb5-88ac-35cb3b8751d2")
-	)
-	(segment
-		(start 207.075 79.9)
-		(end 207.300066 79.674934)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "c502ccea-f499-41af-8694-6fe83cb8c028")
-	)
-	(segment
-		(start 193.357261 60)
-		(end 192.4 60)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "c822ba1b-494e-4472-96f7-5baf6b8f05f6")
-	)
-	(segment
-		(start 206.125 63.586593)
-		(end 206.125 64)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "cb3fa121-3d1e-4415-972e-2568b7258cbf")
-	)
-	(segment
-		(start 209.236616 66.240615)
-		(end 209.236616 63.599865)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "cc235ef2-48ef-4ea8-a763-e037601528d4")
-	)
-	(segment
-		(start 206.800421 79.9)
-		(end 207.075 79.9)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "d0d4fe17-3617-40cb-be50-80b05ae00974")
-	)
-	(segment
-		(start 207.4375 75.257782)
-		(end 207.4375 74.35)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "d0df31fd-b57d-40ec-8a1a-82ee4776ae9b")
-	)
-	(segment
-		(start 211.239331 103.576863)
-		(end 211.239331 99.765223)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "d123ea78-852c-4962-85f0-d350eee5e668")
-	)
-	(segment
-		(start 209.236616 63.599865)
-		(end 207.916241 62.27949)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "d1501c1d-4d71-4eb6-8f04-7617451eca15")
-	)
-	(segment
-		(start 203.33894 72.78606)
-		(end 203.33894 72.666441)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "d59a97f9-5fb5-423f-958a-b646772be9f9")
-	)
-	(segment
-		(start 202.7 78.425)
-		(end 201.886527 78.425)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "d87399e6-132e-4fe1-82b6-2e17bbfaa782")
-	)
-	(segment
-		(start 201.22634 84.857906)
-		(end 201.22634 84.109693)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "db236771-c167-4b9c-a9a6-de0b20eaa07c")
-	)
-	(segment
-		(start 205.45154 62.10344)
-		(end 204.835365 61.487264)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "df6b9ef4-465d-44ac-8ed8-3278298f13eb")
-	)
-	(segment
-		(start 191.6 52.125)
-		(end 197.6 52.125)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "e286b2e4-4df9-4648-96bf-3e6354e23f81")
-	)
-	(segment
-		(start 203 73.125)
-		(end 203.33894 72.78606)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "e80de8e1-d4fb-4a24-9bd1-7970b495554b")
-	)
-	(segment
-		(start 193.875 64)
-		(end 193.875 62.3)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "eb5548bd-0329-478e-8ce6-78d27030810d")
-	)
-	(segment
-		(start 204.175178 82.701293)
-		(end 204.307215 82.833331)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "f169619e-ed2d-41e5-8b1a-30c7bc41a6fd")
-	)
-	(segment
-		(start 204.835365 61.487264)
-		(end 201.40239 61.487264)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "f2f31db4-73ef-453a-8215-9d005bebe93f")
-	)
-	(segment
-		(start 191.075107 70.77486)
-		(end 191.075107 78.250107)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "f3e240b9-c27b-4132-84e4-ec332b6f5852")
-	)
-	(segment
-		(start 193.875 68.2)
-		(end 193.925 68.25)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "f5bf3580-c53f-4f0e-a643-6ac1818091cc")
-	)
-	(segment
-		(start 207.300066 79.674934)
-		(end 207.300066 79.180293)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "f7866e51-e453-40be-8703-3681311171e1")
-	)
-	(segment
-		(start 202.63474 82.701293)
-		(end 204.175178 82.701293)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "f8353325-6f0e-41cd-9529-8103f2e874e8")
-	)
-	(segment
-		(start 207.432103 62.27949)
-		(end 206.529847 63.181746)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "fcc5b481-da7a-4215-bceb-f1aa68ce0098")
-	)
-	(segment
-		(start 193.920263 64.045263)
-		(end 193.920263 65.536415)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "fdff62eb-e36a-440d-995d-1db3c022ad37")
-	)
-	(via
-		(at 193.392113 60.034852)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "0d269157-ee23-490d-9a9e-5c0c099106c1")
-	)
-	(via
-		(at 205.143453 81.556968)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "164754a9-adcc-4f74-81b1-a4d9783ca7cd")
-	)
-	(via
-		(at 193.920263 67.693028)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "2c708f1d-f322-4ae9-90e3-a6864bd5b4f9")
-	)
-	(via
-		(at 209.236616 66.240615)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "400fb75b-07c1-458a-befc-1adc13885aa4")
-	)
-	(via
-		(at 208.3073 106.508894)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "471bbfba-818f-4042-ad4d-6813783d526c")
-	)
-	(via
-		(at 203.33894 72.666441)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "4bef2f94-644f-40cb-9464-9f72adbaaef6")
-	)
-	(via
-		(at 191.075107 70.77486)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "66a8a8be-f43e-4833-b2fc-3f830180b550")
-	)
-	(via
-		(at 196.076876 62.587577)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "7ce2bcfc-15f6-491e-916b-bb8a27f2b301")
-	)
-	(via
-		(at 204.57129 63.33579)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "a08d3273-0dd9-49c9-82dd-1ad28dab15b4")
-	)
-	(via
-		(at 208.3073 124.345414)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "aed33866-cdaa-47b1-b543-59475e355e04")
-	)
-	(via
-		(at 204.307215 82.833331)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "b44ae27b-8e96-4543-913c-ab1284825dcc")
-	)
-	(via
-		(at 207.300066 79.180293)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "bf3c5c34-4ec8-4971-879a-f973663d1672")
-	)
-	(via
-		(at 201.40239 61.487264)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "c045bb11-8d3f-4a3f-ba46-88e0edc131a5")
-	)
-	(via
-		(at 193.920263 65.536415)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "cfed5a7d-5e8b-4019-949b-6a650cb1f3de")
-	)
-	(via
-		(at 208.3073 136.562208)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "dbff50de-7042-4b11-88e5-a57a24146aff")
-	)
-	(via
-		(at 205.45154 62.10344)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "df2f1b87-7688-4b30-8a1c-d93b12b83b66")
-	)
-	(via
-		(at 207.300066 75.395217)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "e697271c-9e6b-4181-83c1-93fb35798375")
-	)
-	(via
-		(at 211.239331 99.765223)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "f05c1efe-6d3f-45b0-a625-69ec574bbd5c")
-	)
-	(via
-		(at 211.239331 103.576863)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "f0893c1e-662e-47e9-98c1-8c4615ecde44")
-	)
-	(segment
-		(start 197.3 85.825893)
-		(end 197.3 84.6)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "0b9c3cb8-e9cd-4cd7-973c-b2311fa5c509")
-	)
-	(segment
-		(start 204.307215 82.833331)
-		(end 205.143453 81.997093)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "0dbfde61-5ee0-4329-ba0c-3e63c439ecf6")
-	)
-	(segment
-		(start 193.920263 65.536415)
-		(end 193.920263 67.693028)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "10c078f9-59b7-427b-82cd-e11fccc96f24")
-	)
-	(segment
-		(start 207.300066 79.180293)
-		(end 207.300066 75.395217)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "10e9b0d2-2139-4fee-832f-3ac872e4de68")
-	)
-	(segment
-		(start 203.33894 72.666441)
-		(end 203.33894 72.006254)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "43aed03e-e7be-4b42-ab4e-1c10685f2bb8")
-	)
-	(segment
-		(start 208.3073 136.562208)
-		(end 208.3073 124.345414)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "488048b2-7069-448a-ba3e-b05bd2aba9cd")
-	)
-	(segment
-		(start 211.239331 99.765223)
-		(end 197.3 85.825893)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "4db8c5d5-6504-4d78-aa4c-3c1eed5a160f")
-	)
-	(segment
-		(start 205.45154 62.10344)
-		(end 205.45154 62.45554)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "5cc20246-bb53-4abb-82fe-1edfc58cb778")
-	)
-	(segment
-		(start 196.076876 62.587577)
-		(end 193.524151 60.034852)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "6571400d-4874-4041-a636-9e964a869b71")
-	)
-	(segment
-		(start 203.33894 72.006254)
-		(end 209.104578 66.240615)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "6f5e0eba-c27a-4412-9f82-c37d26b3d77b")
-	)
-	(segment
-		(start 209.104578 66.240615)
-		(end 209.236616 66.240615)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "818d38f1-10d6-42dc-bfe1-1a2e7ec4f90d")
-	)
-	(segment
-		(start 201.40239 61.487264)
-		(end 200.302077 62.587577)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "8dfb156e-1cb7-4daf-91b6-338363ae836a")
-	)
-	(segment
-		(start 205.45154 62.45554)
-		(end 204.57129 63.33579)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "abbd6d42-bee3-4267-9e85-c614edaff100")
-	)
-	(segment
-		(start 208.3073 106.508894)
-		(end 211.239331 103.576863)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "b1e07804-2e5f-4f0a-bf11-c8cb17886bf7")
-	)
-	(segment
-		(start 191.075107 70.538185)
-		(end 191.075107 70.77486)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "c1bdb44e-52a9-4dcc-b8de-1a7b37add676")
-	)
-	(segment
-		(start 205.143453 81.997093)
-		(end 205.143453 81.556968)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "d2db7ede-4113-4ba5-84cd-ff69c0854d02")
-	)
-	(segment
-		(start 200.302077 62.587577)
-		(end 196.076876 62.587577)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "ef605885-1024-4440-bb91-9b680ca804e0")
-	)
-	(segment
-		(start 193.920263 67.693028)
-		(end 191.075107 70.538185)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "f1a9efe2-f99c-4ffc-a445-81ad9e62f9c9")
-	)
-	(segment
-		(start 193.524151 60.034852)
-		(end 193.392113 60.034852)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "+3V3")
-		(uuid "ffd1e067-f6da-4d97-8728-60f5074d8695")
-	)
-	(segment
 		(start 200.05 139.275)
 		(end 200.05 137.75)
 		(width 0.35)
@@ -93328,22 +94658,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "MUX_A2")
 		(uuid "c282fcec-6f97-47e3-bde7-e691eff658f5")
-	)
-	(segment
-		(start 200.84576 69.247602)
-		(end 194.159258 69.247602)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "MUX_A2")
-		(uuid "42363f9b-9c68-4e3f-9c91-6e1035ea6a96")
-	)
-	(segment
-		(start 194.159258 69.247602)
-		(end 184.095734 79.311126)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "MUX_A2")
-		(uuid "45fd5b58-b4fa-413d-ad7d-b43cad7e6cb8")
 	)
 	(segment
 		(start 181.123955 97.074259)
