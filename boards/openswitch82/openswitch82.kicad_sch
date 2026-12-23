@@ -8200,6 +8200,14 @@
 		(uuid "fe0944dc-025b-4e7c-848f-b74f825e32b3")
 	)
 	(no_connect
+		(at 269.24 314.96)
+		(uuid "146f2b67-2790-45c3-aa71-4799150dae4a")
+	)
+	(no_connect
+		(at 304.8 274.32)
+		(uuid "3c0f32ce-5628-4a85-9ebc-65dc299fc792")
+	)
+	(no_connect
 		(at 304.8 264.16)
 		(uuid "46aafd68-c2df-4ea8-ae05-d705e8a33df5")
 	)
@@ -8216,8 +8224,16 @@
 		(uuid "a33be5a5-f021-475b-8024-e098a76196e3")
 	)
 	(no_connect
+		(at 269.24 320.04)
+		(uuid "d0d92db2-9599-4365-8903-875b52adcb19")
+	)
+	(no_connect
 		(at 304.8 266.7)
 		(uuid "d5fbe125-213c-4f27-9225-b7557d418bf0")
+	)
+	(no_connect
+		(at 269.24 317.5)
+		(uuid "d66b7dc9-334a-4fed-a083-f3ff99275713")
 	)
 	(wire
 		(pts
@@ -11571,6 +11587,16 @@
 	)
 	(wire
 		(pts
+			(xy 304.8 254) (xy 307.34 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86259656-e877-49e2-ae63-a37ebde97a43")
+	)
+	(wire
+		(pts
 			(xy 340.36 381) (xy 340.36 383.54)
 		)
 		(stroke
@@ -13061,6 +13087,16 @@
 	)
 	(wire
 		(pts
+			(xy 304.8 259.08) (xy 307.34 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3ce7eba-b02d-4500-9655-1e437ff77847")
+	)
+	(wire
+		(pts
 			(xy 73.66 86.36) (xy 73.66 91.44)
 		)
 		(stroke
@@ -13108,6 +13144,16 @@
 			(type default)
 		)
 		(uuid "c4abfa65-cfbd-4d8e-9279-e0a3d33d4789")
+	)
+	(wire
+		(pts
+			(xy 269.24 266.7) (xy 266.7 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4b752e5-68e8-4f81-85d6-ff9d46819251")
 	)
 	(wire
 		(pts
@@ -14667,6 +14713,27 @@
 			)
 		)
 	)
+	(global_label "LED5"
+		(shape passive)
+		(at 266.7 294.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "03a992d8-c263-46f8-b244-5efe35c63301")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "VBIAS"
 		(shape passive)
 		(at 472.44 165.1 0)
@@ -15315,6 +15382,27 @@
 			)
 		)
 	)
+	(global_label "LED7"
+		(shape passive)
+		(at 266.7 289.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "21076ec7-425f-49f6-afd5-8a82b14834d4")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "MUX_A0"
 		(shape passive)
 		(at 172.72 48.26 0)
@@ -15384,6 +15472,27 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "LED2"
+		(shape passive)
+		(at 266.7 266.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "25997138-e328-4734-b1c5-d9916faa7b8e")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -16155,6 +16264,27 @@
 			)
 		)
 	)
+	(global_label "LED4"
+		(shape passive)
+		(at 307.34 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5e001d09-240d-4068-bb91-e5c2fbb950df")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "SWDIO"
 		(shape passive)
 		(at 533.4 248.92 180)
@@ -16491,6 +16621,27 @@
 			)
 		)
 	)
+	(global_label "LED8"
+		(shape passive)
+		(at 307.34 292.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "696b3889-73ea-4f75-8291-0b89d37877a7")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "IN1_PB"
 		(shape passive)
 		(at 27.94 152.4 180)
@@ -16584,6 +16735,27 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "LED6"
+		(shape passive)
+		(at 266.7 292.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6ece220a-4381-4421-97db-9f9183503b0f")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -17232,6 +17404,27 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "LED3"
+		(shape passive)
+		(at 307.34 254 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "972c6281-30db-473c-859b-8e643d8d79b6")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -18408,6 +18601,27 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "LED1"
+		(shape passive)
+		(at 266.7 264.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "df2c6f89-cad7-4c47-8f0d-7c10a2ae3c7d")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
