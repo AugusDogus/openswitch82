@@ -14716,6 +14716,7 @@
 	(global_label "LED5"
 		(shape passive)
 		(at 266.7 294.64 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14724,13 +14725,15 @@
 		)
 		(uuid "03a992d8-c263-46f8-b244-5efe35c63301")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 260.1695 294.64 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
@@ -15385,6 +15388,7 @@
 	(global_label "LED7"
 		(shape passive)
 		(at 266.7 289.56 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15393,13 +15397,15 @@
 		)
 		(uuid "21076ec7-425f-49f6-afd5-8a82b14834d4")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 260.1695 289.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
@@ -15478,6 +15484,7 @@
 	(global_label "LED2"
 		(shape passive)
 		(at 266.7 266.7 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15486,13 +15493,15 @@
 		)
 		(uuid "25997138-e328-4734-b1c5-d9916faa7b8e")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 260.1695 266.7 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
@@ -16267,6 +16276,7 @@
 	(global_label "LED4"
 		(shape passive)
 		(at 307.34 259.08 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16275,13 +16285,15 @@
 		)
 		(uuid "5e001d09-240d-4068-bb91-e5c2fbb950df")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 313.8705 259.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -16624,6 +16636,7 @@
 	(global_label "LED8"
 		(shape passive)
 		(at 307.34 292.1 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16632,13 +16645,15 @@
 		)
 		(uuid "696b3889-73ea-4f75-8291-0b89d37877a7")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 313.8705 292.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -16741,6 +16756,7 @@
 	(global_label "LED6"
 		(shape passive)
 		(at 266.7 292.1 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16749,13 +16765,15 @@
 		)
 		(uuid "6ece220a-4381-4421-97db-9f9183503b0f")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 260.1695 292.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
@@ -17410,6 +17428,7 @@
 	(global_label "LED3"
 		(shape passive)
 		(at 307.34 254 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17418,13 +17437,15 @@
 		)
 		(uuid "972c6281-30db-473c-859b-8e643d8d79b6")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 313.8705 254 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -18607,6 +18628,7 @@
 	(global_label "LED1"
 		(shape passive)
 		(at 266.7 264.16 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18615,13 +18637,15 @@
 		)
 		(uuid "df2c6f89-cad7-4c47-8f0d-7c10a2ae3c7d")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 260.1695 264.16 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
@@ -22948,7 +22972,7 @@
 				)
 			)
 		)
-		(property "MPN" "PH2-08-UA"
+		(property "MPN" "PZ254V-12-8P"
 			(at 477.52 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -22959,7 +22983,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Adam Tech"
+		(property "Manufacturer" "XFCN"
 			(at 477.52 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -22969,6 +22993,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C492421"
+			(at 477.52 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "1"
 			(uuid "32378aee-430c-43c6-ab31-60b50f82962b")
