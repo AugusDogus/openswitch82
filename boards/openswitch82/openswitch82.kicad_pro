@@ -373,26 +373,6 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "Power",
-        "pattern": "+5V"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "+5VA"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "+3V3"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "*VBUS"
-      },
-      {
-        "netclass": "Negative rail",
-        "pattern": "-4VA"
-      },
-      {
         "netclass": "Video",
         "pattern": "*IN*_Y"
       },
@@ -455,18 +435,6 @@
       {
         "netclass": "Sync sense",
         "pattern": "*VBIAS"
-      },
-      {
-        "netclass": "Control",
-        "pattern": "*MUX_*"
-      },
-      {
-        "netclass": "Control",
-        "pattern": "*SNS_A*"
-      },
-      {
-        "netclass": "Control",
-        "pattern": "*_EN_N"
       }
     ]
   },
