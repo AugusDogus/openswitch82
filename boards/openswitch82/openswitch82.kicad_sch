@@ -8200,10 +8200,6 @@
 		(uuid "fe0944dc-025b-4e7c-848f-b74f825e32b3")
 	)
 	(no_connect
-		(at 269.24 266.7)
-		(uuid "366f5a6f-f2fc-4d81-9a0a-d525ff1af8d9")
-	)
-	(no_connect
 		(at 304.8 264.16)
 		(uuid "46aafd68-c2df-4ea8-ae05-d705e8a33df5")
 	)
@@ -8212,20 +8208,8 @@
 		(uuid "590daf9f-3285-4ed5-bfff-32568ec6c20a")
 	)
 	(no_connect
-		(at 304.8 254)
-		(uuid "5bde0f80-7611-4269-97ec-8ba57f974d5b")
-	)
-	(no_connect
 		(at 127 284.48)
 		(uuid "6bde12b9-41ea-41fa-b944-470a4a1bd066")
-	)
-	(no_connect
-		(at 269.24 264.16)
-		(uuid "80534ea1-d6c1-4d9a-b67b-d0950baa9722")
-	)
-	(no_connect
-		(at 304.8 259.08)
-		(uuid "89597cf3-57a7-4f0a-be01-39071877e16b")
 	)
 	(no_connect
 		(at 269.24 276.86)
@@ -8764,16 +8748,6 @@
 			(type default)
 		)
 		(uuid "13758cc8-e73b-4b0b-acbf-6f0e471e8123")
-	)
-	(wire
-		(pts
-			(xy 269.24 320.04) (xy 266.7 320.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1528e0dd-5d38-4172-b1d1-4c45f7fc0a40")
 	)
 	(wire
 		(pts
@@ -11747,16 +11721,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 317.5) (xy 266.7 317.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "898c45b2-16e9-4324-827f-9cf6f0b2bc97")
-	)
-	(wire
-		(pts
 			(xy 398.78 45.72) (xy 396.24 45.72)
 		)
 		(stroke
@@ -12147,16 +12111,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 314.96) (xy 266.7 314.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ad05773-0521-493c-bb1e-7f62c11cb0d9")
-	)
-	(wire
-		(pts
 			(xy 350.52 264.16) (xy 360.68 264.16)
 		)
 		(stroke
@@ -12344,16 +12298,6 @@
 			(type default)
 		)
 		(uuid "a5061a6e-e93c-4b60-9eed-a4db627935f5")
-	)
-	(wire
-		(pts
-			(xy 304.8 274.32) (xy 307.34 274.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a50e5834-a35f-4d84-9e25-a9280dbf4ee8")
 	)
 	(wire
 		(pts
@@ -15505,30 +15449,6 @@
 			)
 		)
 	)
-	(global_label "LED4"
-		(shape passive)
-		(at 307.34 274.32 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2d714c43-4ad8-4a09-bf5f-459b70797fa1")
-		(property "Intersheetrefs" ""
-			(at 313.8705 274.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "OUTB_PR"
 		(shape passive)
 		(at 236.22 55.88 0)
@@ -16022,30 +15942,6 @@
 		(uuid "461aaed4-dc95-4081-9603-413c0c2c8b93")
 		(property "Intersheetrefs" ""
 			(at 388.6209 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LED1"
-		(shape passive)
-		(at 266.7 314.96 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "477c382b-ef55-492c-9462-7621c44ab44a")
-		(property "Intersheetrefs" ""
-			(at 260.1695 314.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16945,30 +16841,6 @@
 			)
 		)
 	)
-	(global_label "LED6"
-		(shape passive)
-		(at 266.7 289.56 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7f5d965b-7fcd-45f5-8141-8b43e18bb0e4")
-		(property "Intersheetrefs" ""
-			(at 260.1695 289.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "SNS5_Y"
 		(shape passive)
 		(at 396.24 53.34 180)
@@ -17030,30 +16902,6 @@
 		(uuid "82e5a706-aef4-4f02-ba94-b73fbaad2af1")
 		(property "Intersheetrefs" ""
 			(at 19.4137 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LED7"
-		(shape passive)
-		(at 266.7 292.1 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8427de4f-4e16-447b-a077-444d22d18fd3")
-		(property "Intersheetrefs" ""
-			(at 260.1695 292.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18409,30 +18257,6 @@
 			)
 		)
 	)
-	(global_label "LED3"
-		(shape passive)
-		(at 266.7 320.04 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d5f51f91-3e05-4562-a567-8ec85f88230e")
-		(property "Intersheetrefs" ""
-			(at 260.1695 320.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "IN2_R"
 		(shape passive)
 		(at 271.78 152.4 180)
@@ -18598,30 +18422,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "LED8"
-		(shape passive)
-		(at 266.7 294.64 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e64496d0-ede9-4db9-9a74-b951cd3105c0")
-		(property "Intersheetrefs" ""
-			(at 260.1695 294.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -18817,30 +18617,6 @@
 			)
 		)
 	)
-	(global_label "LED5"
-		(shape passive)
-		(at 307.34 292.1 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "edaf75a1-89ee-466c-ba85-15fc20deef10")
-		(property "Intersheetrefs" ""
-			(at 313.8705 292.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "MUX_A1"
 		(shape passive)
 		(at 50.8 50.8 0)
@@ -18878,30 +18654,6 @@
 		(uuid "f1ac3785-9021-4d1e-bfbd-99832eb88d6c")
 		(property "Intersheetrefs" ""
 			(at 19.4137 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LED2"
-		(shape passive)
-		(at 266.7 317.5 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f36bd2fc-32bc-46b9-b361-3b72491b71db")
-		(property "Intersheetrefs" ""
-			(at 260.1695 317.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -2217,6 +2217,22 @@
 		(color 0 0 0 0)
 		(uuid "ff3e138c-3c33-4183-b93c-f93b1e9e0462")
 	)
+	(no_connect
+		(at 304.8 274.32)
+		(uuid "1e9a416e-3619-4f55-b0de-3595a28dd891")
+	)
+	(no_connect
+		(at 269.24 317.5)
+		(uuid "3f0e37ff-dbd3-421f-b32e-40e5379ec70e")
+	)
+	(no_connect
+		(at 269.24 320.04)
+		(uuid "577b0d03-8b21-41e4-b1e0-c167432a24d7")
+	)
+	(no_connect
+		(at 269.24 314.96)
+		(uuid "9a9cbbbf-0800-451d-91b0-e3f09d118f72")
+	)
 	(wire
 		(pts
 			(xy 243.84 78.74) (xy 251.46 78.74)
@@ -2549,6 +2565,16 @@
 	)
 	(wire
 		(pts
+			(xy 304.8 259.08) (xy 307.34 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "182f0815-00aa-4896-939b-31a1f0c4ad2a")
+	)
+	(wire
+		(pts
 			(xy 238.76 218.44) (xy 238.76 220.98)
 		)
 		(stroke
@@ -2666,6 +2692,16 @@
 			(type default)
 		)
 		(uuid "230d53f1-e322-42ac-94f7-379b35739b2a")
+	)
+	(wire
+		(pts
+			(xy 269.24 264.16) (xy 266.7 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23d8d7a5-c62f-425c-9c5f-ea9cf335d0d0")
 	)
 	(wire
 		(pts
@@ -4129,6 +4165,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 266.7) (xy 266.7 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "976583e9-7215-409c-aad7-cf7aa8a6ef9b")
+	)
+	(wire
+		(pts
 			(xy 152.4 193.04) (xy 167.64 193.04)
 		)
 		(stroke
@@ -5039,6 +5085,16 @@
 	)
 	(wire
 		(pts
+			(xy 304.8 254) (xy 307.34 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df42f0db-c798-4bf7-930a-0166cc2bd755")
+	)
+	(wire
+		(pts
 			(xy 337.82 218.44) (xy 350.52 218.44)
 		)
 		(stroke
@@ -5429,6 +5485,7 @@
 		(uuid "0135807a-f881-4613-beec-b624f2dc37c1")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5450,6 +5507,7 @@
 		(uuid "03e169b2-3562-4e8b-8392-7d841adc6003")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5471,6 +5529,7 @@
 		(uuid "0430afef-d921-4691-b3ce-513a9958989a")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5490,6 +5549,28 @@
 			(justify left)
 		)
 		(uuid "04ff39fe-06d0-4cde-9e60-7e951a35efcd")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED8"
+		(shape passive)
+		(at 307.34 292.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "10c51346-0d33-44b9-ba0c-b99bdf40f537")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
 			(show_name no)
@@ -5513,6 +5594,28 @@
 		(uuid "12bc9e5d-2912-42a4-be4c-7302aab2c829")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED4"
+		(shape passive)
+		(at 307.34 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "159a8909-784b-4926-a731-ee8010db2761")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5534,6 +5637,7 @@
 		(uuid "1e669640-3b15-4117-a05b-e5b082491ea4")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5555,6 +5659,7 @@
 		(uuid "22494105-3889-49fd-850f-9d1d99c2fad8")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5576,6 +5681,7 @@
 		(uuid "22609274-756f-4184-9079-8f4ceebb011f")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5597,6 +5703,7 @@
 		(uuid "239745c1-648b-41ad-8d0b-6cf929f31797")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5618,6 +5725,7 @@
 		(uuid "279f2c70-1df3-4b24-baab-a2a4acb6fd7d")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5639,6 +5747,7 @@
 		(uuid "29ff031a-5f4f-4b75-a180-a167d54afce9")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5660,6 +5769,7 @@
 		(uuid "2e998d39-92b6-4409-bbb0-dbc7fdfac349")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5679,6 +5789,28 @@
 			(justify left)
 		)
 		(uuid "320d8746-5cb9-4527-8e57-a9d572e1944e")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED1"
+		(shape passive)
+		(at 266.7 264.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "32683ba3-886e-40ee-b9d3-6460a386c75b")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
 			(show_name no)
@@ -5702,6 +5834,7 @@
 		(uuid "36802060-dd98-4d19-8316-26ff8a03a21a")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5723,6 +5856,7 @@
 		(uuid "377a46c8-8c57-4626-b3f8-a326efa3955c")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5744,6 +5878,7 @@
 		(uuid "38208760-832b-4e38-b9c4-399b33775b4a")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5765,6 +5900,7 @@
 		(uuid "38a04402-d8f2-40ac-8d76-7a8efd4c3273")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5786,6 +5922,7 @@
 		(uuid "3db4e366-2b1d-4100-91a2-f3a4b975e4b7")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5807,6 +5944,7 @@
 		(uuid "3e520906-d3a3-4b42-8b9d-0dc726f8edb7")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5828,6 +5966,7 @@
 		(uuid "414bb310-a384-41a2-ad59-da37adca065b")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5849,6 +5988,7 @@
 		(uuid "4530eac9-decd-4dde-9a4b-9086a4a5ba30")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5870,6 +6010,7 @@
 		(uuid "462524ee-1be4-40ff-ae8d-98ab73ece88b")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5891,6 +6032,7 @@
 		(uuid "4b730fb1-0559-49cf-b09b-b7ca8cbe811a")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5912,6 +6054,7 @@
 		(uuid "4d79b4cd-485e-454a-90dd-d35b29946b74")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5933,6 +6076,7 @@
 		(uuid "4e304f33-3934-4c7f-bc18-41833bcf9de9")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5954,6 +6098,7 @@
 		(uuid "4e994b2e-15c8-4bad-a66b-18397c14ef8c")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5975,6 +6120,7 @@
 		(uuid "56d82b0e-0c8d-49fa-81e5-f3b027cf2a06")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5996,6 +6142,7 @@
 		(uuid "571cb3cb-d4d1-4ebf-82eb-7978dcb4edce")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6017,6 +6164,7 @@
 		(uuid "5aa34be4-ca5b-4756-a71d-daa974693196")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6038,6 +6186,7 @@
 		(uuid "5b562973-1090-4af9-b511-201d40eb0e79")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6059,6 +6208,7 @@
 		(uuid "5e4a6a32-e7fe-4d2f-bc01-93598c3b8e61")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6080,6 +6230,7 @@
 		(uuid "5f04954e-237a-4ad1-adc2-115b07884aa6")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6101,6 +6252,7 @@
 		(uuid "61ebe4db-852a-4aef-a2f9-78d372e76e0e")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6122,6 +6274,7 @@
 		(uuid "62e25373-9831-43ae-87ba-7d316fc01784")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6143,6 +6296,7 @@
 		(uuid "630c2904-b122-422d-ba50-36c93b56c263")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6164,6 +6318,7 @@
 		(uuid "683c35e4-17d8-4fa6-a929-86711163a969")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6185,6 +6340,7 @@
 		(uuid "685b828f-23d1-4381-9d16-f388ca50979f")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6206,6 +6362,7 @@
 		(uuid "6b36b96d-6fde-4ba1-9b59-5d6ec5864c20")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6227,6 +6384,7 @@
 		(uuid "6ba1389a-7de5-4c61-9d4e-5342100fa106")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6248,6 +6406,7 @@
 		(uuid "7726690c-87f7-4cde-bf08-11ace7dfecc5")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6269,6 +6428,7 @@
 		(uuid "794500c3-7519-4f61-9adb-3c1aed52cc10")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6290,6 +6450,7 @@
 		(uuid "7bdae3b0-48c2-4965-876e-115db7264244")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6311,6 +6472,7 @@
 		(uuid "84382ee9-3577-4a6c-8770-3c5d3bde3998")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6332,6 +6494,7 @@
 		(uuid "877cf701-5e38-4b6c-b5e5-36355f587db2")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6353,6 +6516,7 @@
 		(uuid "887e7294-5486-4270-beb4-2c3fb5f4c2d3")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6374,6 +6538,7 @@
 		(uuid "8c807833-db69-4178-8a4d-c21adfb6c5fc")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6395,6 +6560,7 @@
 		(uuid "8c88e3fd-8114-423e-a7d1-51f1981cbf5d")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6416,6 +6582,7 @@
 		(uuid "936ae027-b92d-48a5-b618-5b53d7ef4923")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6437,6 +6604,7 @@
 		(uuid "945808be-181c-4f40-95b8-a3c50cdc6cbf")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6458,6 +6626,7 @@
 		(uuid "94d84725-74ac-4b3d-a1db-98cda479502a")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6477,6 +6646,49 @@
 			(justify left)
 		)
 		(uuid "9911f5fc-eb5b-476e-93c8-0e314e65825c")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED2"
+		(shape passive)
+		(at 266.7 266.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b9a14220-e3a3-4d41-a165-eb47baa14708")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED7"
+		(shape passive)
+		(at 266.7 289.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ba9cda1f-7b19-47f3-9ca8-7179ff2c77d5")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
 			(show_name no)
@@ -6500,6 +6712,7 @@
 		(uuid "bb6ce272-1d14-4a7a-8345-754c561471e3")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6521,6 +6734,7 @@
 		(uuid "c118448c-ac74-4de0-87ce-4431e6795943")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6540,6 +6754,28 @@
 			(justify left)
 		)
 		(uuid "d1065762-d00b-4c06-932f-69d323f3c5d9")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED6"
+		(shape passive)
+		(at 266.7 292.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d1254a05-29e2-4e25-a998-778e51e42574")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
 			(show_name no)
@@ -6563,6 +6799,7 @@
 		(uuid "d2c3e7f4-3a92-46af-9c47-674338120e55")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6582,6 +6819,28 @@
 			(justify left)
 		)
 		(uuid "d40f221b-f631-4af0-960b-0f73404f869e")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED5"
+		(shape passive)
+		(at 266.7 294.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d8fa55bd-24b8-488e-901e-5c40ca307c8e")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
 			(show_name no)
@@ -6605,6 +6864,7 @@
 		(uuid "da79103d-8a94-4d6c-ae52-82d2863e564c")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6626,6 +6886,7 @@
 		(uuid "dfc69bb5-4b6d-49f1-aa1a-b08509ea1fc8")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6647,6 +6908,7 @@
 		(uuid "e1b2ee25-62e3-4f50-9f7a-94ba854b2a74")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6668,6 +6930,7 @@
 		(uuid "e36d5f1e-123e-448e-8545-0a88ddc30fea")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6687,6 +6950,28 @@
 			(justify left)
 		)
 		(uuid "e46801f9-a64f-406a-81de-bf013210dec7")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED3"
+		(shape passive)
+		(at 307.34 254 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e52ec723-ecd9-4d6d-9b2b-2be0a2d9005b")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
 			(show_name no)
@@ -6710,6 +6995,7 @@
 		(uuid "ef8bc51f-6610-46ad-aa5b-1a0dcc2930c2")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6731,6 +7017,7 @@
 		(uuid "f52a4382-24d0-45e7-af9b-c79c312a7deb")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6752,6 +7039,7 @@
 		(uuid "f816e45d-88fc-4bb8-99e7-3ff613130d1a")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6762,7 +7050,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 50.8 90)
 		(unit 1)
@@ -6800,6 +7087,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 50.8 0)
@@ -6828,12 +7120,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9dbf8478-a8a4-45fb-b34a-56f5fb3d2616")
@@ -6851,7 +7153,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 195.58 0)
 		(unit 1)
@@ -6929,7 +7230,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 78.74 0)
 		(mirror y)
@@ -6968,6 +7268,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 78.74 0)
@@ -6996,12 +7301,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "76b800e5-bc9a-40f6-9e86-e9119bd320d8")
@@ -7019,7 +7334,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 241.3 0)
 		(unit 1)
@@ -7097,7 +7411,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 205.74 0)
 		(unit 1)
@@ -7135,6 +7448,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 205.74 0)
@@ -7163,12 +7481,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 167.64 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "12642342-0552-4352-ab4d-add398d10d6c")
@@ -7186,7 +7514,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 86.36 0)
 		(unit 1)
@@ -7264,7 +7591,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 81.28 90)
 		(unit 1)
@@ -7302,6 +7628,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 81.28 0)
@@ -7330,12 +7661,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c6c38e9c-2ed2-4324-91ab-5fb2669872bf")
@@ -7353,7 +7694,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 66.04 0)
 		(unit 1)
@@ -7391,6 +7731,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 66.04 0)
@@ -7419,12 +7764,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 365.76 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7c2c6a4d-7937-4c55-ba26-5bdc5dd27f4f")
@@ -7442,7 +7797,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 203.2 0)
 		(mirror y)
@@ -7481,6 +7835,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 203.2 0)
@@ -7509,12 +7868,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "389b37a9-5283-4cd3-b16f-034d03304f50")
@@ -7532,7 +7901,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 213.36 0)
 		(mirror y)
@@ -7571,6 +7939,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 213.36 0)
@@ -7599,12 +7972,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "185d44c3-8ddc-4b65-bb07-11c0da3d75d5")
@@ -7622,7 +8005,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 180.34 35.56 0)
 		(unit 1)
@@ -7660,6 +8042,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 180.34 35.56 0)
@@ -7688,12 +8075,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 180.34 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "cac101a5-6b62-4536-bce4-f71c2e936b9d")
@@ -7711,7 +8108,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 48.26 0)
 		(mirror y)
@@ -7750,6 +8146,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 48.26 0)
@@ -7778,12 +8179,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "e8373bcf-7748-4848-b64a-c48788d9603f")
@@ -7801,7 +8212,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 50.8 0)
 		(unit 1)
@@ -7839,6 +8249,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 50.8 0)
@@ -7867,12 +8282,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 365.76 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2f12ba0f-edc7-4687-bd12-4078b35067ea")
@@ -7890,7 +8315,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 86.36 0)
 		(unit 1)
@@ -7968,7 +8392,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 40.64 0)
 		(unit 1)
@@ -8046,7 +8469,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 220.98 0)
 		(unit 1)
@@ -8084,6 +8506,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 220.98 0)
@@ -8112,12 +8539,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 68.58 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a5e812eb-be67-43c3-a81f-65434292d9c4")
@@ -8135,7 +8572,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 96.52 90)
 		(unit 1)
@@ -8173,6 +8609,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 96.52 0)
@@ -8201,12 +8642,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "29af8d0e-cbb5-4d1e-8df9-5cb702792551")
@@ -8224,7 +8675,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 116.84 0)
 		(unit 1)
@@ -8302,7 +8752,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 154.94 90)
 		(unit 1)
@@ -8340,6 +8789,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 154.94 0)
@@ -8368,12 +8822,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "454c1b46-c812-4632-ab1d-1618b96a3762")
@@ -8391,7 +8855,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 236.22 0)
 		(unit 1)
@@ -8429,6 +8892,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 236.22 0)
@@ -8457,12 +8925,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 167.64 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6a9a2b2c-41ec-4d23-b469-41f925219f51")
@@ -8480,7 +8958,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 378.46 154.94 0)
 		(unit 1)
@@ -8518,6 +8995,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 378.46 154.94 0)
@@ -8546,12 +9028,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 378.46 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4d9977c7-50df-4591-a4c2-8fe210ccfdc2")
@@ -8569,7 +9061,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 220.98 90)
 		(unit 1)
@@ -8607,6 +9098,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 220.98 0)
@@ -8635,12 +9131,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f7efef9d-68ff-4e1c-8729-1d2d5437c755")
@@ -8658,7 +9164,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 96.52 0)
 		(unit 1)
@@ -8696,6 +9201,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 96.52 0)
@@ -8724,12 +9234,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 266.7 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bd8f062a-a272-48d9-9c19-af7ae6129163")
@@ -8747,7 +9267,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 231.14 90)
 		(unit 1)
@@ -8785,6 +9304,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 231.14 0)
@@ -8813,12 +9337,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9342658f-a2e9-4c93-9336-2868289d5f1f")
@@ -8836,7 +9370,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 111.76 0)
 		(unit 1)
@@ -8874,6 +9407,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 111.76 0)
@@ -8902,12 +9440,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 365.76 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9c8912b7-1fa9-413a-a76a-c2a0272f30a0")
@@ -8925,7 +9473,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 63.5 0)
 		(mirror y)
@@ -8964,6 +9511,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 63.5 0)
@@ -8992,12 +9544,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ed894fa1-f67e-4eaa-b418-56c677f99850")
@@ -9015,7 +9577,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 180.34 0)
 		(unit 1)
@@ -9093,7 +9654,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 175.26 0)
 		(unit 1)
@@ -9131,6 +9691,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 175.26 0)
@@ -9159,12 +9724,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 167.64 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4e422f7b-08f2-4b2c-9c23-db34099f62e7")
@@ -9182,7 +9757,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 213.36 0)
 		(mirror y)
@@ -9221,6 +9795,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 213.36 0)
@@ -9249,12 +9828,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4d37cead-3f4f-4896-af71-20b38a4b2455")
@@ -9272,7 +9861,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 86.36 0)
 		(unit 1)
@@ -9350,7 +9938,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 205.74 0)
 		(unit 1)
@@ -9428,7 +10015,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 71.12 0)
 		(unit 1)
@@ -9506,7 +10092,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 33.02 0)
 		(mirror y)
@@ -9545,6 +10130,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 33.02 0)
@@ -9573,12 +10163,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "cd8a91a0-24b1-4439-81bf-c58785207c22")
@@ -9596,7 +10196,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 236.22 90)
 		(unit 1)
@@ -9634,6 +10233,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 236.22 0)
@@ -9662,12 +10266,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1f243662-c959-4bf1-9503-083b993130bc")
@@ -9685,7 +10299,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 111.76 90)
 		(unit 1)
@@ -9723,6 +10336,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 111.76 0)
@@ -9751,12 +10369,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c43271d0-e906-4197-9f9e-28fe3d393592")
@@ -9774,7 +10402,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 40.64 0)
 		(unit 1)
@@ -9852,7 +10479,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 109.22 0)
 		(mirror y)
@@ -9891,6 +10517,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 109.22 0)
@@ -9919,12 +10550,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "120c3a2d-020a-4a09-a5ed-9a9cdcae8edf")
@@ -9942,7 +10583,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 111.76 90)
 		(unit 1)
@@ -9980,6 +10620,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 111.76 0)
@@ -10008,12 +10653,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3704b1fb-5410-4e87-bce5-291911072059")
@@ -10031,7 +10686,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 63.5 0)
 		(mirror y)
@@ -10070,6 +10724,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 63.5 0)
@@ -10098,12 +10757,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "0eb35c9e-0ac5-4a78-a67f-5aa4999872b1")
@@ -10121,7 +10790,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 35.56 90)
 		(unit 1)
@@ -10159,6 +10827,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 35.56 0)
@@ -10187,12 +10860,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6f081643-5507-489a-af1f-b4e4cfb88fa0")
@@ -10210,7 +10893,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 48.26 0)
 		(mirror y)
@@ -10249,6 +10931,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 48.26 0)
@@ -10277,12 +10964,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bd0d5e2b-791a-4a46-9890-f7e2c883544b")
@@ -10300,7 +10997,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 200.66 0)
 		(unit 1)
@@ -10338,6 +11034,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 200.66 0)
@@ -10366,12 +11067,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 266.7 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1e87275d-8b95-4736-95f1-a3158d9cc898")
@@ -10389,7 +11100,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 172.72 0)
 		(mirror y)
@@ -10428,6 +11138,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 172.72 0)
@@ -10456,12 +11171,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "67b04aea-1a16-409d-8ce6-d0d26494c8bb")
@@ -10479,7 +11204,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 218.44 0)
 		(mirror y)
@@ -10518,6 +11242,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 218.44 0)
@@ -10546,12 +11275,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "438a22ba-c329-46d4-935f-f7380d537d23")
@@ -10569,7 +11308,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 157.48 0)
 		(mirror y)
@@ -10608,6 +11346,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 157.48 0)
@@ -10636,12 +11379,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "63962310-9d18-4680-a708-027ad66e3d42")
@@ -10659,7 +11412,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 78.74 0)
 		(mirror y)
@@ -10698,6 +11450,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 78.74 0)
@@ -10726,12 +11483,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "385d4f7b-5f0f-42e3-a795-db092e8062b8")
@@ -10749,7 +11516,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 101.6 0)
 		(unit 1)
@@ -10827,7 +11593,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 116.84 0)
 		(unit 1)
@@ -10905,7 +11670,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 190.5 0)
 		(unit 1)
@@ -10943,6 +11707,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 190.5 0)
@@ -10971,12 +11740,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 68.58 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1c413e66-fdbd-4386-8284-e9dcad29d80f")
@@ -10994,7 +11773,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 78.74 0)
 		(mirror y)
@@ -11033,6 +11811,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 78.74 0)
@@ -11061,12 +11844,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9672a63b-f091-49f9-b60c-8343706d01dc")
@@ -11084,7 +11877,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 233.68 0)
 		(mirror y)
@@ -11123,6 +11915,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 233.68 0)
@@ -11151,12 +11948,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "98515b4f-3870-4bc5-8547-f2bda6a9d0ad")
@@ -11174,7 +11981,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 101.6 0)
 		(unit 1)
@@ -11252,7 +12058,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 154.94 0)
 		(unit 1)
@@ -11290,6 +12095,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 154.94 0)
@@ -11318,12 +12128,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 266.7 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bf32c3fc-78c2-4b62-aa94-007d0e224e7f")
@@ -11341,7 +12161,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 190.5 90)
 		(unit 1)
@@ -11379,6 +12198,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 190.5 0)
@@ -11407,12 +12231,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6285b945-dbb2-4f84-b467-8eea398f8c29")
@@ -11430,7 +12264,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 152.4 0)
 		(mirror y)
@@ -11469,6 +12302,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 152.4 0)
@@ -11497,12 +12335,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d5e2d908-ba38-4075-a1ba-3ac2d4c706fa")
@@ -11520,7 +12368,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 180.34 160.02 0)
 		(unit 1)
@@ -11558,6 +12405,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 180.34 160.02 0)
@@ -11586,12 +12438,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 180.34 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f15df5f5-59d4-4659-ab54-e87e8757d48f")
@@ -11609,7 +12471,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 175.26 90)
 		(unit 1)
@@ -11647,6 +12508,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 175.26 0)
@@ -11675,12 +12541,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9a6ab4a9-be46-4427-ba29-4914a789f74a")
@@ -11698,7 +12574,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 101.6 0)
 		(unit 1)
@@ -11776,7 +12651,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 160.02 0)
 		(unit 1)
@@ -11854,7 +12728,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 231.14 0)
 		(unit 1)
@@ -11892,6 +12765,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 231.14 0)
@@ -11920,12 +12798,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 266.7 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "509f84c6-cfd4-4567-986b-9283049f677a")
@@ -11943,7 +12831,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 185.42 0)
 		(unit 1)
@@ -11981,6 +12868,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 185.42 0)
@@ -12009,12 +12901,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 266.7 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "feb38aeb-3179-44ed-b391-55c069dd1843")
@@ -12032,7 +12934,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 279.4 200.66 0)
 		(unit 1)
@@ -12070,6 +12971,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 279.4 200.66 0)
@@ -12098,12 +13004,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 279.4 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "67601d4b-2058-4d13-942c-ff7fdf2a0948")
@@ -12121,7 +13037,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 167.64 0)
 		(mirror y)
@@ -12160,6 +13075,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 167.64 0)
@@ -12188,12 +13108,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a9252a93-cc3d-4954-8318-928c93e4c2ad")
@@ -12211,7 +13141,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 81.28 81.28 0)
 		(unit 1)
@@ -12249,6 +13178,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 81.28 81.28 0)
@@ -12277,12 +13211,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ca0234b1-475c-4871-b9ba-2f63c45f330a")
@@ -12300,7 +13244,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 378.46 81.28 0)
 		(unit 1)
@@ -12338,6 +13281,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 378.46 81.28 0)
@@ -12366,12 +13314,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 378.46 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "aa6bc955-df3f-4a3e-a77d-3b2aea532a48")
@@ -12389,7 +13347,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 226.06 0)
 		(unit 1)
@@ -12467,7 +13424,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 109.22 0)
 		(mirror y)
@@ -12506,6 +13462,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 109.22 0)
@@ -12534,12 +13495,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "528d0d0f-abbd-4984-8c25-a98421ca11b3")
@@ -12557,7 +13528,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 218.44 0)
 		(mirror y)
@@ -12596,6 +13566,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 218.44 0)
@@ -12624,12 +13599,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6e2a03ce-5c73-42fc-8929-8b6f3856b15e")
@@ -12647,7 +13632,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 109.22 0)
 		(mirror y)
@@ -12686,6 +13670,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 109.22 0)
@@ -12714,12 +13703,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7899bb89-009c-40ee-8341-23ccf34cfd46")
@@ -12737,7 +13736,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 205.74 0)
 		(unit 1)
@@ -12775,6 +13773,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 205.74 0)
@@ -12803,12 +13806,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 68.58 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3546adfd-efc1-4eb8-8597-5e5c8075d93c")
@@ -12826,7 +13839,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 71.12 0)
 		(unit 1)
@@ -12904,7 +13916,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 241.3 0)
 		(unit 1)
@@ -12982,7 +13993,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 93.98 0)
 		(mirror y)
@@ -13021,6 +14031,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 93.98 0)
@@ -13049,12 +14064,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "0ba52a57-e3bc-4a9c-b483-274c7bddcb5c")
@@ -13072,7 +14097,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 55.88 0)
 		(unit 1)
@@ -13150,7 +14174,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 157.48 0)
 		(mirror y)
@@ -13189,6 +14212,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 157.48 0)
@@ -13217,12 +14245,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "910fe017-3272-4eb1-9658-c216850b951a")
@@ -13240,7 +14278,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 35.56 90)
 		(unit 1)
@@ -13278,6 +14315,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 35.56 0)
@@ -13306,12 +14348,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b9dcd78a-882c-421b-9994-8830bc922a8d")
@@ -13329,7 +14381,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 170.18 90)
 		(unit 1)
@@ -13367,6 +14418,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 170.18 0)
@@ -13395,12 +14451,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2f3e62fb-2fd7-4faa-b1c1-86b077d10b54")
@@ -13418,7 +14484,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 185.42 90)
 		(unit 1)
@@ -13456,6 +14521,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 185.42 0)
@@ -13484,12 +14554,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9d8aa03b-6e88-4ca3-af66-1ce5c01bc144")
@@ -13507,7 +14587,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 190.5 0)
 		(unit 1)
@@ -13545,6 +14624,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 190.5 0)
@@ -13573,12 +14657,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 167.64 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "12dd86d6-724d-4aba-93a0-a43163e7a6d7")
@@ -13596,7 +14690,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 81.28 0)
 		(unit 1)
@@ -13634,6 +14727,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 81.28 0)
@@ -13662,12 +14760,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 266.7 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9b8bbae1-f560-43c5-967c-c2ed1ba65d0c")
@@ -13685,7 +14793,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 152.4 0)
 		(mirror y)
@@ -13724,6 +14831,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 152.4 0)
@@ -13752,12 +14864,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ea4ed7d0-f0ae-461b-aa7d-0a377784e961")
@@ -13775,7 +14897,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 78.74 0)
 		(mirror y)
@@ -13814,6 +14935,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 78.74 0)
@@ -13842,12 +14968,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b87d5bad-6c6d-4ecb-b3ba-f40f0605aa5c")
@@ -13865,7 +15001,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 81.28 90)
 		(unit 1)
@@ -13903,6 +15038,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 81.28 0)
@@ -13931,12 +15071,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "28c99500-86a0-469a-9a76-ab3171007af1")
@@ -13954,7 +15104,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 33.02 0)
 		(mirror y)
@@ -13993,6 +15142,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 33.02 0)
@@ -14021,12 +15175,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a508dce7-48af-4d06-9278-b7e5ac3c05a3")
@@ -14044,7 +15208,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 33.02 0)
 		(mirror y)
@@ -14083,6 +15246,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 33.02 0)
@@ -14111,12 +15279,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1d89f712-8a5e-462a-b4d1-a738e3c757fd")
@@ -14134,7 +15312,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 220.98 0)
 		(unit 1)
@@ -14172,6 +15349,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 220.98 0)
@@ -14200,12 +15382,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 167.64 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6aad0aee-cd8c-4312-9683-dd4905cc528a")
@@ -14223,7 +15415,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 175.26 90)
 		(unit 1)
@@ -14261,6 +15452,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 175.26 0)
@@ -14289,12 +15485,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ffd08247-e9bd-4b11-9133-8c4a923b357c")
@@ -14312,7 +15518,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 203.2 0)
 		(mirror y)
@@ -14351,6 +15556,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 203.2 0)
@@ -14379,12 +15589,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "94dadfcc-bc2f-46e1-8d96-21f4ac52cddb")
@@ -14402,7 +15622,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 200.66 0)
 		(unit 1)
@@ -14440,6 +15659,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 200.66 0)
@@ -14468,12 +15692,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 365.76 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "be6dbd6f-f3f5-43f5-b392-ec9312eaf822")
@@ -14491,7 +15725,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 220.98 90)
 		(unit 1)
@@ -14529,6 +15762,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 220.98 0)
@@ -14557,12 +15795,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bb339871-d9f0-4c59-a90b-082a84aae7fb")
@@ -14580,7 +15828,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 55.88 0)
 		(unit 1)
@@ -14658,7 +15905,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 231.14 0)
 		(unit 1)
@@ -14696,6 +15942,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 231.14 0)
@@ -14724,12 +15975,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 365.76 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7cb60ebd-7360-4a34-bcbe-7e76b023a141")
@@ -14747,7 +16008,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 63.5 0)
 		(mirror y)
@@ -14786,6 +16046,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 63.5 0)
@@ -14814,12 +16079,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "0e2c77ed-1bf0-4107-9933-1c8d466de41d")
@@ -14837,7 +16112,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 111.76 0)
 		(unit 1)
@@ -14875,6 +16149,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 111.76 0)
@@ -14903,12 +16182,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 266.7 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "40e9c02b-fee2-4935-a239-498f17ae8039")
@@ -14926,7 +16215,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 160.02 0)
 		(unit 1)
@@ -15004,7 +16292,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 215.9 0)
 		(unit 1)
@@ -15042,6 +16329,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 215.9 0)
@@ -15070,12 +16362,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 266.7 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2d79b0c7-c415-4162-83a3-7689f0b7f663")
@@ -15093,7 +16395,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 66.04 90)
 		(unit 1)
@@ -15131,6 +16432,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 66.04 0)
@@ -15159,12 +16465,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f5ba4167-89d0-425b-9be6-9fe43387e7cb")
@@ -15182,7 +16498,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 205.74 0)
 		(unit 1)
@@ -15260,7 +16575,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 154.94 0)
 		(unit 1)
@@ -15298,6 +16612,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 154.94 0)
@@ -15326,12 +16645,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 365.76 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9bb9f0ad-c584-4fb8-ae1f-cfa89834f930")
@@ -15349,7 +16678,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 170.18 90)
 		(unit 1)
@@ -15387,6 +16715,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 170.18 0)
@@ -15415,12 +16748,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9d91d440-40b6-4e44-becd-92db4ccc6cbb")
@@ -15438,7 +16781,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 63.5 0)
 		(mirror y)
@@ -15477,6 +16819,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 63.5 0)
@@ -15505,12 +16852,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "71ee8a21-83fc-49e1-987f-4475018ace49")
@@ -15528,7 +16885,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 66.04 0)
 		(unit 1)
@@ -15566,6 +16922,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 66.04 0)
@@ -15594,12 +16955,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 266.7 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a3730cb5-d7b8-447b-832e-91a6fe775747")
@@ -15617,7 +16988,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 172.72 0)
 		(mirror y)
@@ -15656,6 +17026,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 172.72 0)
@@ -15684,12 +17059,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "5824c20c-4867-4b7a-823a-3f06fa733ef9")
@@ -15707,7 +17092,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 228.6 0)
 		(mirror y)
@@ -15746,6 +17130,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 228.6 0)
@@ -15774,12 +17163,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6712a445-0004-48ff-b126-ff42c4c7372e")
@@ -15797,7 +17196,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 40.64 0)
 		(unit 1)
@@ -15875,7 +17273,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 165.1 0)
 		(unit 1)
@@ -15953,7 +17350,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 160.02 90)
 		(unit 1)
@@ -15991,6 +17387,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 160.02 0)
@@ -16019,12 +17420,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "66bc7d7f-addf-47c1-b412-41fb8160493b")
@@ -16042,7 +17453,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 71.12 0)
 		(unit 1)
@@ -16120,7 +17530,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 220.98 0)
 		(unit 1)
@@ -16198,7 +17607,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 81.28 90)
 		(unit 1)
@@ -16236,6 +17644,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 81.28 0)
@@ -16264,12 +17677,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6747a60f-d9eb-4dc9-980e-14196742e6a7")
@@ -16287,7 +17710,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 35.56 0)
 		(unit 1)
@@ -16325,6 +17747,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 35.56 0)
@@ -16353,12 +17780,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 365.76 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "744efa34-3603-4a37-9f15-ddea0ba7b498")
@@ -16376,7 +17813,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 35.56 0)
 		(unit 1)
@@ -16414,6 +17850,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 35.56 0)
@@ -16442,12 +17883,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 266.7 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "96370cbd-f63c-4ca3-a8c8-ddc7d9cd9264")
@@ -16465,7 +17916,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 35.56 90)
 		(unit 1)
@@ -16503,6 +17953,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 35.56 0)
@@ -16531,12 +17986,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "0a99c2ca-4c9c-4852-ae18-42c2720de033")
@@ -16554,7 +18019,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 160.02 0)
 		(unit 1)
@@ -16592,6 +18056,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 160.02 0)
@@ -16620,12 +18089,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 68.58 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9b218299-da7d-4e73-9872-b2ea760b8a00")
@@ -16643,7 +18122,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 198.12 0)
 		(mirror y)
@@ -16682,6 +18160,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 198.12 0)
@@ -16710,12 +18193,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6a8f4e18-82b0-48ff-8e86-3609c1f5078a")
@@ -16733,7 +18226,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 187.96 0)
 		(mirror y)
@@ -16772,6 +18264,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 187.96 0)
@@ -16800,12 +18297,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d6a69729-7099-48a9-91a0-a6bbc11103f0")
@@ -16823,7 +18330,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 111.76 90)
 		(unit 1)
@@ -16861,6 +18367,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 111.76 0)
@@ -16889,12 +18400,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f874b2f8-9709-4bea-964a-2ee56e06a6c8")
@@ -16912,7 +18433,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 200.66 90)
 		(unit 1)
@@ -16950,6 +18470,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 200.66 0)
@@ -16978,12 +18503,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "066f2983-4e42-4946-871a-630a970d19e5")
@@ -17001,7 +18536,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 236.22 90)
 		(unit 1)
@@ -17039,6 +18573,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 236.22 0)
@@ -17067,12 +18606,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7ed34fdb-1781-476d-ac84-64dec9153d85")
@@ -17090,7 +18639,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 93.98 0)
 		(mirror y)
@@ -17129,6 +18677,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 93.98 0)
@@ -17157,12 +18710,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9f6fa80b-a964-4cd6-b740-a593d8705288")
@@ -17180,7 +18743,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 50.8 0)
 		(unit 1)
@@ -17218,6 +18780,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 50.8 0)
@@ -17246,12 +18813,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 167.64 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "54380988-9137-486c-b297-2802031a48ce")
@@ -17269,7 +18846,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 200.66 90)
 		(unit 1)
@@ -17307,6 +18883,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 200.66 0)
@@ -17335,12 +18916,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "941feeb8-ce08-419e-aebb-d650c70da8a3")
@@ -17358,7 +18949,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 185.42 0)
 		(unit 1)
@@ -17396,6 +18986,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 185.42 0)
@@ -17424,12 +19019,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 365.76 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ced46e70-d5af-4a5e-b882-36b9528b5b9e")
@@ -17447,7 +19052,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 226.06 0)
 		(unit 1)
@@ -17525,7 +19129,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 81.28 0)
 		(unit 1)
@@ -17563,6 +19166,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 81.28 0)
@@ -17591,12 +19199,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 68.58 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f2f1a5a7-367d-43ee-97bd-05ff46a19f69")
@@ -17614,7 +19232,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 228.6 0)
 		(mirror y)
@@ -17653,6 +19270,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 228.6 0)
@@ -17681,12 +19303,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d982fcfd-af8f-4521-8a33-135b81767f59")
@@ -17704,7 +19336,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 96.52 0)
 		(unit 1)
@@ -17742,6 +19373,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 96.52 0)
@@ -17770,12 +19406,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 68.58 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "e4409ce9-1926-457f-947a-f384484e0aba")
@@ -17793,7 +19439,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 187.96 0)
 		(mirror y)
@@ -17832,6 +19477,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 187.96 0)
@@ -17860,12 +19510,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ae7e7ae3-e283-4f03-aeca-31620c4dbd43")
@@ -17883,7 +19543,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 33.02 0)
 		(mirror y)
@@ -17922,6 +19581,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 33.02 0)
@@ -17950,12 +19614,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "78e815c0-5bf0-4fb2-a691-741c5ced452a")
@@ -17973,7 +19647,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 165.1 0)
 		(unit 1)
@@ -18051,7 +19724,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 210.82 0)
 		(unit 1)
@@ -18129,7 +19801,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 182.88 0)
 		(mirror y)
@@ -18168,6 +19839,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 182.88 0)
@@ -18196,12 +19872,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7f541e9f-e0f1-482e-a58f-a70cdd0def4e")
@@ -18219,7 +19905,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 96.52 0)
 		(unit 1)
@@ -18257,6 +19942,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 96.52 0)
@@ -18285,12 +19975,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 167.64 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f119cf4d-d65f-4477-8c76-e41f11715a96")
@@ -18308,7 +20008,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 116.84 0)
 		(unit 1)
@@ -18386,7 +20085,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 231.14 90)
 		(unit 1)
@@ -18424,6 +20122,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 231.14 0)
@@ -18452,12 +20155,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "53c0b232-b44c-470e-9a3b-3397d7a4873e")
@@ -18475,7 +20188,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 220.98 0)
 		(unit 1)
@@ -18553,7 +20265,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 50.8 0)
 		(unit 1)
@@ -18591,6 +20302,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 50.8 0)
@@ -18619,12 +20335,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 68.58 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "7fcb78c3-ff9b-447e-b28a-abd989b28656")
@@ -18642,7 +20368,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 175.26 0)
 		(unit 1)
@@ -18720,7 +20445,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 81.28 0)
 		(unit 1)
@@ -18758,6 +20482,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 81.28 0)
@@ -18786,12 +20515,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 167.64 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ea1fcf65-fb16-4df2-8a54-a2f085c2d6e1")
@@ -18809,7 +20548,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 205.74 90)
 		(unit 1)
@@ -18847,6 +20585,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 205.74 0)
@@ -18875,12 +20618,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "65b9ade1-225b-449c-b7de-a43d331d4a48")
@@ -18898,7 +20651,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 81.28 205.74 0)
 		(unit 1)
@@ -18936,6 +20688,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 81.28 205.74 0)
@@ -18964,12 +20721,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 81.28 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "75bcd149-bc42-43bf-8e76-f1cc9e5d287b")
@@ -18987,7 +20754,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 190.5 90)
 		(unit 1)
@@ -19025,6 +20791,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 190.5 0)
@@ -19053,12 +20824,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "74efc0d3-39ff-49f8-b06a-7dfa5a1254aa")
@@ -19076,7 +20857,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 111.76 0)
 		(unit 1)
@@ -19114,6 +20894,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 111.76 0)
@@ -19142,12 +20927,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 167.64 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d40c371a-1d1c-4652-9689-3891dd322956")
@@ -19165,7 +20960,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 50.8 90)
 		(unit 1)
@@ -19203,6 +20997,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 50.8 0)
@@ -19231,12 +21030,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b3cdadb6-475e-4b29-b20d-f227874dd626")
@@ -19254,7 +21063,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 81.28 0)
 		(unit 1)
@@ -19292,6 +21100,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 81.28 0)
@@ -19320,12 +21133,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 365.76 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1afd0fc2-2b26-4d75-bec1-8cd2afc093f4")
@@ -19343,7 +21166,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 180.34 81.28 0)
 		(unit 1)
@@ -19381,6 +21203,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 180.34 81.28 0)
@@ -19409,12 +21236,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 180.34 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "450638aa-8f77-41f2-a97b-be5348739882")
@@ -19432,7 +21269,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 180.34 0)
 		(unit 1)
@@ -19510,7 +21346,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 160.02 90)
 		(unit 1)
@@ -19548,6 +21383,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 160.02 0)
@@ -19576,12 +21416,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c62518f5-f747-4725-82ed-cd0ad23e0248")
@@ -19599,7 +21449,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 96.52 90)
 		(unit 1)
@@ -19637,6 +21486,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 96.52 0)
@@ -19665,12 +21519,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a96bb2c0-30d0-4c1f-9b45-8f081ed7f110")
@@ -19688,7 +21552,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 96.52 0)
 		(unit 1)
@@ -19726,6 +21589,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 96.52 0)
@@ -19754,12 +21622,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 365.76 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a5096adb-f3b6-42a9-88f7-5850bee4a07d")
@@ -19777,7 +21655,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 96.52 90)
 		(unit 1)
@@ -19815,6 +21692,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 96.52 0)
@@ -19843,12 +21725,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a5bb5ead-2d97-4feb-9c17-231912bf080c")
@@ -19866,7 +21758,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 215.9 90)
 		(unit 1)
@@ -19904,6 +21795,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 215.9 0)
@@ -19932,12 +21828,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "dd18d475-a729-4b69-aa62-61ef60ec4934")
@@ -19955,7 +21861,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 175.26 0)
 		(unit 1)
@@ -20033,7 +21938,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 66.04 90)
 		(unit 1)
@@ -20071,6 +21975,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 66.04 0)
@@ -20099,12 +22008,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4b1d81cd-8271-4e3b-bad2-73da6bacb699")
@@ -20122,7 +22041,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 160.02 0)
 		(unit 1)
@@ -20160,6 +22078,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 160.02 0)
@@ -20188,12 +22111,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 167.64 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "67c43234-a7e6-4f56-a224-d01aab53c4f7")
@@ -20211,7 +22144,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 111.76 0)
 		(unit 1)
@@ -20249,6 +22181,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 111.76 0)
@@ -20277,12 +22214,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 68.58 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "79ce6861-2ad2-46c8-b3b7-cdf9ddf68a5b")
@@ -20300,7 +22247,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 210.82 0)
 		(unit 1)
@@ -20378,7 +22324,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 66.04 90)
 		(unit 1)
@@ -20416,6 +22361,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 66.04 0)
@@ -20444,12 +22394,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f2c3c03c-53ef-4fd6-a6b5-46a29fe1efa3")
@@ -20467,7 +22427,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 233.68 0)
 		(mirror y)
@@ -20506,6 +22465,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 233.68 0)
@@ -20534,12 +22498,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "e6c3e83c-bf22-4e43-a0f8-f38c0b53c928")
@@ -20557,7 +22531,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 236.22 0)
 		(unit 1)
@@ -20595,6 +22568,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 236.22 0)
@@ -20623,12 +22601,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 68.58 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "79f40169-a052-4760-ac6a-11b4a0242fd4")
@@ -20646,7 +22634,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 279.4 35.56 0)
 		(unit 1)
@@ -20684,6 +22671,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 279.4 35.56 0)
@@ -20712,12 +22704,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 279.4 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8888f713-2110-42b7-a1c6-dc1366f1965e")
@@ -20735,7 +22737,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 48.26 0)
 		(mirror y)
@@ -20774,6 +22775,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 48.26 0)
@@ -20802,12 +22808,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "22217517-b8c0-4bf5-875d-2293dafa5130")
@@ -20825,7 +22841,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 81.28 35.56 0)
 		(unit 1)
@@ -20863,6 +22878,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 81.28 35.56 0)
@@ -20891,12 +22911,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 81.28 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4ca19eb9-faf7-4223-9e96-6995d65b73cb")
@@ -20914,7 +22944,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 35.56 0)
 		(unit 1)
@@ -20952,6 +22981,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 35.56 0)
@@ -20980,12 +23014,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 167.64 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "29d92264-310e-47df-9028-f9fb2d372f8b")
@@ -21003,7 +23047,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 205.74 90)
 		(unit 1)
@@ -21041,6 +23084,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 205.74 0)
@@ -21069,12 +23117,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "974c2af8-fa4c-45b7-9b0d-ee71c8e39e59")
@@ -21092,7 +23150,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 215.9 0)
 		(unit 1)
@@ -21130,6 +23187,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 215.9 0)
@@ -21158,12 +23220,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1003T5E"
 			(at 365.76 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1e7f89c1-1f32-4f40-a0dd-7131355f0efb")
@@ -21181,7 +23253,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 109.22 0)
 		(mirror y)
@@ -21220,6 +23291,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 109.22 0)
@@ -21248,12 +23324,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bcba6d76-8c5b-4e38-9522-c10a8be0a75f")
@@ -21271,7 +23357,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 182.88 0)
 		(mirror y)
@@ -21310,6 +23395,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 182.88 0)
@@ -21338,12 +23428,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9103cddc-fd51-4a0f-a6d8-5a25962244ce")
@@ -21361,7 +23461,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 195.58 0)
 		(unit 1)
@@ -21439,7 +23538,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 101.6 0)
 		(unit 1)
@@ -21517,7 +23615,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 40.64 55.88 0)
 		(unit 1)
@@ -21595,7 +23692,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 215.9 90)
 		(unit 1)
@@ -21633,6 +23729,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 215.9 0)
@@ -21661,12 +23762,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "549be3e5-29f9-442e-b8ba-b9d53861b14d")
@@ -21684,7 +23795,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 86.36 0)
 		(unit 1)
@@ -21762,7 +23872,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 35.56 90)
 		(unit 1)
@@ -21800,6 +23909,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 35.56 0)
@@ -21828,12 +23942,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3c73706c-bbcc-4b2a-b5af-17503244eaa5")
@@ -21851,7 +23975,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 35.56 0)
 		(unit 1)
@@ -21889,6 +24012,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 35.56 0)
@@ -21917,12 +24045,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 68.58 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9f0cf93a-c371-468d-bff7-1eae852e8ceb")
@@ -21940,7 +24078,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 139.7 93.98 0)
 		(mirror y)
@@ -21979,6 +24116,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 93.98 0)
@@ -22007,12 +24149,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 139.7 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "cad3103c-3bf1-49de-85f9-ca042a821023")
@@ -22030,7 +24182,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 190.5 0)
 		(unit 1)
@@ -22108,7 +24259,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 175.26 0)
 		(unit 1)
@@ -22146,6 +24296,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 175.26 0)
@@ -22174,12 +24329,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 68.58 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "083db204-231f-433f-a902-80562a14a9ac")
@@ -22197,7 +24362,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 116.84 0)
 		(unit 1)
@@ -22275,7 +24439,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 66.04 90)
 		(unit 1)
@@ -22313,6 +24476,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 66.04 0)
@@ -22341,12 +24509,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b829f950-3a2e-46b1-9aca-f2f432bb6c9d")
@@ -22364,7 +24542,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 111.76 90)
 		(unit 1)
@@ -22402,6 +24579,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 111.76 0)
@@ -22430,12 +24612,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "94b3f46b-9d29-4a6c-8c21-ecb30a46f983")
@@ -22453,7 +24645,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 190.5 0)
 		(unit 1)
@@ -22531,7 +24722,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 279.4 154.94 0)
 		(unit 1)
@@ -22569,6 +24759,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 279.4 154.94 0)
@@ -22597,12 +24792,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 279.4 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "cc991092-6961-46f8-91e2-9afe28a3013b")
@@ -22620,7 +24825,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 238.76 198.12 0)
 		(mirror y)
@@ -22659,6 +24863,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 238.76 198.12 0)
@@ -22687,12 +24896,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 238.76 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "730ba9a5-5e15-4f79-9bb6-f185a96487fe")
@@ -22710,7 +24929,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 68.58 66.04 0)
 		(unit 1)
@@ -22748,6 +24966,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 68.58 66.04 0)
@@ -22776,12 +24999,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 68.58 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "cfeaae94-7d3e-4df9-826a-6115720a543c")
@@ -22799,7 +25032,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 378.46 200.66 0)
 		(unit 1)
@@ -22837,6 +25069,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 378.46 200.66 0)
@@ -22865,12 +25102,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 378.46 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "99d9a5af-bbfe-4c06-afca-c80a200efb90")
@@ -22888,7 +25135,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 279.4 81.28 0)
 		(unit 1)
@@ -22926,6 +25172,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 279.4 81.28 0)
@@ -22954,12 +25205,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 279.4 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a76e266d-9d3c-448e-b0cd-bbfc61d88d2b")
@@ -22977,7 +25238,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 71.12 0)
 		(unit 1)
@@ -23055,7 +25315,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 350.52 154.94 90)
 		(unit 1)
@@ -23093,6 +25352,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 350.52 154.94 0)
@@ -23121,12 +25385,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 350.52 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "df503c94-bd26-4111-b826-6d39d0f420e1")
@@ -23144,7 +25418,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 48.26 0)
 		(mirror y)
@@ -23183,6 +25456,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 48.26 0)
@@ -23211,12 +25489,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4e35dd55-d4ab-42c1-a6fb-fd9dc2484872")
@@ -23234,7 +25522,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 378.46 35.56 0)
 		(unit 1)
@@ -23272,6 +25559,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 378.46 35.56 0)
@@ -23300,12 +25592,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 378.46 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4c7e597b-9fff-4ca2-8844-8f233d6bbcfa")
@@ -23323,7 +25625,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 81.28 160.02 0)
 		(unit 1)
@@ -23361,6 +25662,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 81.28 160.02 0)
@@ -23389,12 +25695,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 81.28 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bf8b9ffd-12b3-4580-a0de-b71d8ef655bd")
@@ -23412,7 +25728,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 167.64 66.04 0)
 		(unit 1)
@@ -23450,6 +25765,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 167.64 66.04 0)
@@ -23478,12 +25798,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 167.64 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "735b967d-fc7c-49d6-b970-36e33f7cb4fa")
@@ -23501,7 +25831,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 96.52 90)
 		(unit 1)
@@ -23539,6 +25868,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 96.52 0)
@@ -23567,12 +25901,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "db8c00b1-8629-41dd-a3f8-d9fc954e65da")
@@ -23590,7 +25934,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 152.4 81.28 90)
 		(unit 1)
@@ -23628,6 +25971,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 81.28 0)
@@ -23656,12 +26004,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 152.4 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "73f0857b-2362-44c9-944a-8896328a9c72")
@@ -23679,7 +26037,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 180.34 205.74 0)
 		(unit 1)
@@ -23717,6 +26074,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 180.34 205.74 0)
@@ -23745,12 +26107,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF1001T5E"
 			(at 180.34 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4641f477-d872-496b-a521-4a0ecb59a6db")
@@ -23768,7 +26140,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 139.7 55.88 0)
 		(unit 1)
@@ -23846,7 +26217,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 40.64 0)
 		(unit 1)
@@ -23924,7 +26294,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 337.82 236.22 0)
 		(unit 1)
@@ -24002,7 +26371,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 337.82 167.64 0)
 		(mirror y)
@@ -24041,6 +26409,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 337.82 167.64 0)
@@ -24069,12 +26442,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 337.82 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9d1eee7d-05eb-4d01-b586-bb0ceb80197b")
@@ -24092,7 +26475,6 @@
 		)
 	)
 	(symbol
-		(lib_name "power:GND")
 		(lib_id "power:GND")
 		(at 238.76 236.22 0)
 		(unit 1)
@@ -24170,7 +26552,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 365.76 170.18 0)
 		(unit 1)
@@ -24208,6 +26589,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 365.76 170.18 0)
@@ -24236,12 +26622,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 365.76 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ae7231d2-3261-4f29-8927-d895829826ff")
@@ -24259,7 +26655,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 185.42 90)
 		(unit 1)
@@ -24297,6 +26692,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 185.42 0)
@@ -24325,12 +26725,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "0bfcbd4f-c1bd-48da-aab9-92e6a008791c")
@@ -24348,7 +26758,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 50.8 0)
 		(unit 1)
@@ -24386,6 +26795,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 50.8 0)
@@ -24414,12 +26828,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 266.7 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f5f7e696-b220-4c92-8911-233a62de95c5")
@@ -24437,7 +26861,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 53.34 50.8 90)
 		(unit 1)
@@ -24475,6 +26898,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 53.34 50.8 0)
@@ -24503,12 +26931,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 53.34 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9d649f5f-44eb-4ab0-9e98-3e741843eec6")
@@ -24526,7 +26964,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_TVS_Small")
 		(lib_id "Device:D_TVS_Small")
 		(at 251.46 50.8 90)
 		(unit 1)
@@ -24564,6 +27001,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 251.46 50.8 0)
@@ -24592,12 +27034,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "H5VSD3B"
 			(at 251.46 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8e8035e2-b28a-4abb-b36d-afcc054a5a64")
@@ -24615,7 +27067,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector:Conn_Coaxial")
 		(lib_id "Connector:Conn_Coaxial")
 		(at 40.64 93.98 0)
 		(mirror y)
@@ -24654,6 +27105,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 40.64 93.98 0)
@@ -24682,12 +27138,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Same Sky"
 			(at 40.64 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "5ba78002-e64f-44d3-9de2-07674dece339")
@@ -24705,7 +27171,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:R_Small_US")
 		(lib_id "Device:R_Small_US")
 		(at 266.7 170.18 0)
 		(unit 1)
@@ -24743,6 +27208,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 266.7 170.18 0)
@@ -24771,12 +27241,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "0603WAF750JT5E"
 			(at 266.7 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "cee53524-8024-41e0-9bad-d5dd972d246c")
