@@ -847,6 +847,14 @@
       {
         "netclass": "POWER",
         "pattern": "GND"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "Net-(F1-Pad1)"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "Net-(D100-K)"
       }
     ]
   },
